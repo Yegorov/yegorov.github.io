@@ -2,11 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://yegorov.github.io/tags/acme/</loc>
-    <lastmod>2026-11-23T12:00:00+03:00</lastmod>
-  </url><url>
     <loc>https://yegorov.github.io/</loc>
-    <lastmod>2026-11-23T12:00:00+03:00</lastmod>
+    <lastmod>2026-11-26T09:24:14+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru"
@@ -17,6 +14,46 @@
                 hreflang="en"
                 href="https://yegorov.github.io/"
                 />
+  </url><url>
+    <loc>https://yegorov.github.io/tags/ascii/</loc>
+    <lastmod>2026-11-26T09:24:14+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/binary/</loc>
+    <lastmod>2026-11-26T09:24:14+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/encode/</loc>
+    <lastmod>2026-11-26T09:24:14+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/encoding/</loc>
+    <lastmod>2026-11-26T09:24:14+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/notes/</loc>
+    <lastmod>2026-11-26T09:24:14+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/ruby/</loc>
+    <lastmod>2026-11-26T09:24:14+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/</loc>
+    <lastmod>2026-11-26T09:24:14+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/"
+                />
+  </url><url>
+    <loc>https://yegorov.github.io/notes/text-encoding-in-ruby/</loc>
+    <lastmod>2026-11-26T09:24:14+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/utf-8/</loc>
+    <lastmod>2026-11-26T09:24:14+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/acme/</loc>
+    <lastmod>2026-11-23T12:00:00+03:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/categories/</loc>
     <lastmod>2026-11-23T12:00:00+03:00</lastmod>
@@ -80,19 +117,6 @@
     <loc>https://yegorov.github.io/series/ssl-cert/</loc>
     <lastmod>2026-11-23T12:00:00+03:00</lastmod>
   </url><url>
-    <loc>https://yegorov.github.io/tags/</loc>
-    <lastmod>2026-11-23T12:00:00+03:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="https://yegorov.github.io/ru/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://yegorov.github.io/tags/"
-                />
-  </url><url>
     <loc>https://yegorov.github.io/tags/tls/</loc>
     <lastmod>2026-11-23T12:00:00+03:00</lastmod>
   </url><url>
@@ -106,12 +130,6 @@
     <lastmod>2026-11-19T09:34:07+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/notes/heredoc-in-ruby/</loc>
-    <lastmod>2026-11-19T09:34:07+00:00</lastmod>
-  </url><url>
-    <loc>https://yegorov.github.io/notes/</loc>
-    <lastmod>2026-11-19T09:34:07+00:00</lastmod>
-  </url><url>
-    <loc>https://yegorov.github.io/tags/ruby/</loc>
     <lastmod>2026-11-19T09:34:07+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/tags/string/</loc>
@@ -157,12 +175,6 @@
     <lastmod>2026-11-12T08:50:47+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/tags/array/</loc>
-    <lastmod>2026-11-05T08:59:52+00:00</lastmod>
-  </url><url>
-    <loc>https://yegorov.github.io/tags/ascii/</loc>
-    <lastmod>2026-11-05T08:59:52+00:00</lastmod>
-  </url><url>
-    <loc>https://yegorov.github.io/tags/binary/</loc>
     <lastmod>2026-11-05T08:59:52+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/tags/data/</loc>
