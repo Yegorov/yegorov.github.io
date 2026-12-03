@@ -6,8 +6,50 @@
     <description>Recent content in Tags on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 26 Nov 2026 09:24:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:06:52 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Array</title>
+      <link>https://yegorov.github.io/tags/array/</link>
+      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/array/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Literal</title>
+      <link>https://yegorov.github.io/tags/literal/</link>
+      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/literal/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Percent</title>
+      <link>https://yegorov.github.io/tags/percent/</link>
+      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/percent/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ruby</title>
+      <link>https://yegorov.github.io/tags/ruby/</link>
+      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/ruby/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>String</title>
+      <link>https://yegorov.github.io/tags/string/</link>
+      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/string/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Symbol</title>
+      <link>https://yegorov.github.io/tags/symbol/</link>
+      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/symbol/</guid>
+      <description></description>
+    </item>
     <item>
       <title>ASCII</title>
       <link>https://yegorov.github.io/tags/ascii/</link>
@@ -34,13 +76,6 @@
       <link>https://yegorov.github.io/tags/encoding/</link>
       <pubDate>Thu, 26 Nov 2026 09:24:14 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/encoding/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Ruby</title>
-      <link>https://yegorov.github.io/tags/ruby/</link>
-      <pubDate>Thu, 26 Nov 2026 09:24:14 +0000</pubDate>
-      <guid>https://yegorov.github.io/tags/ruby/</guid>
       <description></description>
     </item>
     <item>
@@ -121,13 +156,6 @@
       <description></description>
     </item>
     <item>
-      <title>String</title>
-      <link>https://yegorov.github.io/tags/string/</link>
-      <pubDate>Thu, 19 Nov 2026 09:34:07 +0000</pubDate>
-      <guid>https://yegorov.github.io/tags/string/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Text</title>
       <link>https://yegorov.github.io/tags/text/</link>
       <pubDate>Thu, 19 Nov 2026 09:34:07 +0000</pubDate>
@@ -181,13 +209,6 @@
       <link>https://yegorov.github.io/tags/task/</link>
       <pubDate>Thu, 12 Nov 2026 08:50:47 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/task/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Array</title>
-      <link>https://yegorov.github.io/tags/array/</link>
-      <pubDate>Thu, 05 Nov 2026 08:59:52 +0000</pubDate>
-      <guid>https://yegorov.github.io/tags/array/</guid>
       <description></description>
     </item>
     <item>
