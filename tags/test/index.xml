@@ -6,8 +6,15 @@
     <description>Recent content in Test on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 27 Aug 2026 08:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:57:56 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/test/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The stdout constant and variable in Ruby</title>
+      <link>https://yegorov.github.io/notes/the-stdout-constant-and-variable-in-ruby/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/notes/the-stdout-constant-and-variable-in-ruby/</guid>
+      <description>&lt;p&gt;If you work with Ruby and build a simple console script, you&amp;rsquo;ve most likely used &lt;code&gt;puts&lt;/code&gt; or &lt;code&gt;print&lt;/code&gt; to output information to the terminal. These global methods write data directly to the standard output stream with zero extra setup.&lt;/p&gt;&#xA;&lt;p&gt;Of course, if you&amp;rsquo;re building a large CLI application, you should avoid writing directly to stdout. Instead, pass an IO object through method arguments that, depending on the configuration, points either to the stdout stream or to a file.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Use Minitest one-line pattern matching assert in Ruby</title>
       <link>https://yegorov.github.io/notes/use-minitest-one-line-pattern-matching-assert-in-ruby/</link>

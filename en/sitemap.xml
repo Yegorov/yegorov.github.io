@@ -2,14 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://yegorov.github.io/tags/ansible/</loc>
-    <lastmod>2026-12-07T12:00:00+03:00</lastmod>
-  </url><url>
-    <loc>https://yegorov.github.io/categories/ansible/</loc>
-    <lastmod>2026-12-07T12:00:00+03:00</lastmod>
-  </url><url>
     <loc>https://yegorov.github.io/</loc>
-    <lastmod>2026-12-07T12:00:00+03:00</lastmod>
+    <lastmod>2026-12-10T08:57:56+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru"
@@ -20,6 +14,52 @@
                 hreflang="en"
                 href="https://yegorov.github.io/"
                 />
+  </url><url>
+    <loc>https://yegorov.github.io/tags/cli/</loc>
+    <lastmod>2026-12-10T08:57:56+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/dependencyinjection/</loc>
+    <lastmod>2026-12-10T08:57:56+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/io/</loc>
+    <lastmod>2026-12-10T08:57:56+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/methodinjection/</loc>
+    <lastmod>2026-12-10T08:57:56+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/notes/</loc>
+    <lastmod>2026-12-10T08:57:56+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/ruby/</loc>
+    <lastmod>2026-12-10T08:57:56+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/stdout/</loc>
+    <lastmod>2026-12-10T08:57:56+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/</loc>
+    <lastmod>2026-12-10T08:57:56+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/"
+                />
+  </url><url>
+    <loc>https://yegorov.github.io/tags/test/</loc>
+    <lastmod>2026-12-10T08:57:56+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/notes/the-stdout-constant-and-variable-in-ruby/</loc>
+    <lastmod>2026-12-10T08:57:56+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/tags/ansible/</loc>
+    <lastmod>2026-12-07T12:00:00+03:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/categories/ansible/</loc>
+    <lastmod>2026-12-07T12:00:00+03:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/categories/</loc>
     <lastmod>2026-12-07T12:00:00+03:00</lastmod>
@@ -52,19 +92,6 @@
     <loc>https://yegorov.github.io/categories/python/</loc>
     <lastmod>2026-12-07T12:00:00+03:00</lastmod>
   </url><url>
-    <loc>https://yegorov.github.io/tags/</loc>
-    <lastmod>2026-12-07T12:00:00+03:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="https://yegorov.github.io/ru/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://yegorov.github.io/tags/"
-                />
-  </url><url>
     <loc>https://yegorov.github.io/tags/uv/</loc>
     <lastmod>2026-12-07T12:00:00+03:00</lastmod>
   </url><url>
@@ -77,16 +104,10 @@
     <loc>https://yegorov.github.io/tags/literal/</loc>
     <lastmod>2026-12-03T09:06:52+00:00</lastmod>
   </url><url>
-    <loc>https://yegorov.github.io/notes/</loc>
-    <lastmod>2026-12-03T09:06:52+00:00</lastmod>
-  </url><url>
     <loc>https://yegorov.github.io/tags/percent/</loc>
     <lastmod>2026-12-03T09:06:52+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/notes/percent-literals-in-ruby/</loc>
-    <lastmod>2026-12-03T09:06:52+00:00</lastmod>
-  </url><url>
-    <loc>https://yegorov.github.io/tags/ruby/</loc>
     <lastmod>2026-12-03T09:06:52+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/tags/string/</loc>
@@ -279,9 +300,6 @@
     <loc>https://yegorov.github.io/tags/hash/</loc>
     <lastmod>2026-10-13T09:26:41+00:00</lastmod>
   </url><url>
-    <loc>https://yegorov.github.io/tags/io/</loc>
-    <lastmod>2026-10-13T09:26:41+00:00</lastmod>
-  </url><url>
     <loc>https://yegorov.github.io/tags/sha256/</loc>
     <lastmod>2026-10-13T09:26:41+00:00</lastmod>
   </url><url>
@@ -314,9 +332,6 @@
   </url><url>
     <loc>https://yegorov.github.io/tags/textsection/</loc>
     <lastmod>2026-10-01T10:21:10+00:00</lastmod>
-  </url><url>
-    <loc>https://yegorov.github.io/tags/cli/</loc>
-    <lastmod>2026-09-24T08:31:46+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/tags/command/</loc>
     <lastmod>2026-09-24T08:31:46+00:00</lastmod>
@@ -388,9 +403,6 @@
     <lastmod>2026-08-27T08:50:00+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/tags/patternmatching/</loc>
-    <lastmod>2026-08-27T08:50:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yegorov.github.io/tags/test/</loc>
     <lastmod>2026-08-27T08:50:00+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/notes/use-minitest-one-line-pattern-matching-assert-in-ruby/</loc>
@@ -1039,9 +1051,6 @@
     <lastmod>2026-02-03T14:07:26+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/tags/shell/</loc>
-    <lastmod>2026-02-03T14:07:26+00:00</lastmod>
-  </url><url>
-    <loc>https://yegorov.github.io/tags/stdout/</loc>
     <lastmod>2026-02-03T14:07:26+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/notes/rails-runner-export-tables-row-count/</loc>

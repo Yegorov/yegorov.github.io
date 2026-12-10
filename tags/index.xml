@@ -6,8 +6,57 @@
     <description>Recent content in Tags on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:57:56 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CLI</title>
+      <link>https://yegorov.github.io/tags/cli/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/cli/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>DependencyInjection</title>
+      <link>https://yegorov.github.io/tags/dependencyinjection/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/dependencyinjection/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>IO</title>
+      <link>https://yegorov.github.io/tags/io/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/io/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MethodInjection</title>
+      <link>https://yegorov.github.io/tags/methodinjection/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/methodinjection/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ruby</title>
+      <link>https://yegorov.github.io/tags/ruby/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/ruby/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Stdout</title>
+      <link>https://yegorov.github.io/tags/stdout/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/stdout/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Test</title>
+      <link>https://yegorov.github.io/tags/test/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/test/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Ansible</title>
       <link>https://yegorov.github.io/tags/ansible/</link>
@@ -55,13 +104,6 @@
       <link>https://yegorov.github.io/tags/percent/</link>
       <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/percent/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Ruby</title>
-      <link>https://yegorov.github.io/tags/ruby/</link>
-      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
-      <guid>https://yegorov.github.io/tags/ruby/</guid>
       <description></description>
     </item>
     <item>
@@ -352,13 +394,6 @@
       <description></description>
     </item>
     <item>
-      <title>IO</title>
-      <link>https://yegorov.github.io/tags/io/</link>
-      <pubDate>Tue, 13 Oct 2026 09:26:41 +0000</pubDate>
-      <guid>https://yegorov.github.io/tags/io/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>SHA256</title>
       <link>https://yegorov.github.io/tags/sha256/</link>
       <pubDate>Tue, 13 Oct 2026 09:26:41 +0000</pubDate>
@@ -419,13 +454,6 @@
       <link>https://yegorov.github.io/tags/textsection/</link>
       <pubDate>Thu, 01 Oct 2026 10:21:10 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/textsection/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>CLI</title>
-      <link>https://yegorov.github.io/tags/cli/</link>
-      <pubDate>Thu, 24 Sep 2026 08:31:46 +0000</pubDate>
-      <guid>https://yegorov.github.io/tags/cli/</guid>
       <description></description>
     </item>
     <item>
@@ -566,13 +594,6 @@
       <link>https://yegorov.github.io/tags/patternmatching/</link>
       <pubDate>Thu, 27 Aug 2026 08:50:00 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/patternmatching/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Test</title>
-      <link>https://yegorov.github.io/tags/test/</link>
-      <pubDate>Thu, 27 Aug 2026 08:50:00 +0000</pubDate>
-      <guid>https://yegorov.github.io/tags/test/</guid>
       <description></description>
     </item>
     <item>
@@ -1798,13 +1819,6 @@
       <link>https://yegorov.github.io/tags/shell/</link>
       <pubDate>Tue, 03 Feb 2026 14:07:26 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/shell/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Stdout</title>
-      <link>https://yegorov.github.io/tags/stdout/</link>
-      <pubDate>Tue, 03 Feb 2026 14:07:26 +0000</pubDate>
-      <guid>https://yegorov.github.io/tags/stdout/</guid>
       <description></description>
     </item>
     <item>
