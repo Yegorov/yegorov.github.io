@@ -6,8 +6,57 @@
     <description>Recent content in Tags on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:57:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:46:38 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ansible</title>
+      <link>https://yegorov.github.io/tags/ansible/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/ansible/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pip</title>
+      <link>https://yegorov.github.io/tags/pip/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/pip/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pipx</title>
+      <link>https://yegorov.github.io/tags/pipx/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/pipx/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Python</title>
+      <link>https://yegorov.github.io/tags/python/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/python/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Uv</title>
+      <link>https://yegorov.github.io/tags/uv/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/uv/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Venv</title>
+      <link>https://yegorov.github.io/tags/venv/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/venv/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Virtualenv</title>
+      <link>https://yegorov.github.io/tags/virtualenv/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/virtualenv/</guid>
+      <description></description>
+    </item>
     <item>
       <title>CLI</title>
       <link>https://yegorov.github.io/tags/cli/</link>
@@ -55,34 +104,6 @@
       <link>https://yegorov.github.io/tags/test/</link>
       <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/test/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Ansible</title>
-      <link>https://yegorov.github.io/tags/ansible/</link>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/ansible/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Pip</title>
-      <link>https://yegorov.github.io/tags/pip/</link>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/pip/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Python</title>
-      <link>https://yegorov.github.io/tags/python/</link>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/python/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Uv</title>
-      <link>https://yegorov.github.io/tags/uv/</link>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/uv/</guid>
       <description></description>
     </item>
     <item>
