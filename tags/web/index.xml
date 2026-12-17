@@ -6,8 +6,15 @@
     <description>Recent content in Web on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 26 May 2026 08:31:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:08 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/web/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rack - web server interface in Ruby</title>
+      <link>https://yegorov.github.io/notes/rack-web-server-interface-in-ruby/</link>
+      <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
+      <guid>https://yegorov.github.io/notes/rack-web-server-interface-in-ruby/</guid>
+      <description>&lt;p&gt;One of the most commonly confused libraries in Ruby is the web server interface &lt;a href=&#34;https://rack.github.io/rack/main/index.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rack&lt;/a&gt;. Admit it - anyone who started learning Ruby (especially if it was your first scripting language) and web development mixed up Rack and Rake at first.&lt;/p&gt;&#xA;&lt;p&gt;In short, it&amp;rsquo;s an interface that connects your Ruby application (usually built on a framework) to a web server through a simple protocol. The interface itself is straightforward: it&amp;rsquo;s any callable object - a class or instance with a call method, a lambda, or a Proc that takes a single env hash argument and returns a three-element array: the status code, a headers hash, and the response body.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fast way logout all users on your site</title>
       <link>https://yegorov.github.io/notes/fast-way-logout-all-users-on-your-site/</link>
