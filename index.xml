@@ -16,6 +16,13 @@
       <description>&lt;p&gt;One of the most commonly confused libraries in Ruby is the web server interface &lt;a href=&#34;https://rack.github.io/rack/main/index.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rack&lt;/a&gt;. Admit it - anyone who started learning Ruby (especially if it was your first scripting language) and web development mixed up Rack and Rake at first.&lt;/p&gt;&#xA;&lt;p&gt;In short, it&amp;rsquo;s an interface that connects your Ruby application (usually built on a framework) to a web server through a simple protocol. The interface itself is straightforward: it&amp;rsquo;s any callable object - a class or instance with a call method, a lambda, or a Proc that takes a single env hash argument and returns a three-element array: the status code, a headers hash, and the response body.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Ruby on Rails, Golang &amp; Rust Development Services | Senior Engineer</title>
+      <link>https://yegorov.github.io/hire/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://yegorov.github.io/hire/</guid>
+      <description>&lt;h2&gt;&#xA;7+ years of commercial experience in backend development and scalable web systems architecture. Core stack: Ruby on Rails, with proven production experience in Golang and Rust. Open to full-time remote roles, B2B contracts, and consulting&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Over my career, I have successfully delivered 32+ commercial projects, taking them from initial architecture to production.&#xA;My experience spans the entire product spectrum, including:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Full-featured E-commerce platforms&lt;/li&gt;&#xA;&lt;li&gt;Complex CRM &amp;amp; ERP systems&lt;/li&gt;&#xA;&lt;li&gt;High-traffic dynamic promo sites &amp;amp; landing pages&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;I focus on writing clean, maintainable code, optimizing database performance, and building seamless third-party integrations that drive business value.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Use uv for install Ansible</title>
       <link>https://yegorov.github.io/notes/use-uv-for-install-ansible/</link>
       <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>

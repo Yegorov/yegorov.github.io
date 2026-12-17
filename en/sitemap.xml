@@ -55,6 +55,19 @@
     <loc>https://yegorov.github.io/tags/web/</loc>
     <lastmod>2026-12-17T09:00:08+00:00</lastmod>
   </url><url>
+    <loc>https://yegorov.github.io/hire/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/hire/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/hire/"
+                />
+  </url><url>
     <loc>https://yegorov.github.io/tags/ansible/</loc>
     <lastmod>2026-12-14T09:46:38+00:00</lastmod>
   </url><url>

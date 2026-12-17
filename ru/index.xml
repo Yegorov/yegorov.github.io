@@ -6,8 +6,15 @@
     <description>Recent content on Артем Егоров</description>
     <generator>Hugo</generator>
     <language>ru</language>
-    <lastBuildDate>Thu, 21 May 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/ru/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Услуги Ruby on Rails разработчика — разработка на Go и Rust</title>
+      <link>https://yegorov.github.io/ru/hire/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/hire/</guid>
+      <description>&lt;h2&gt;&#xA;7+ лет коммерческого опыта в бэкенд-разработке и проектированию web-систем. Основной стек — Ruby on Rails, также успешно решаю задачи на Golang и Rust. Открыт к предложениям о работе и проектному сотрудничеству&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;За эти годы я успешно реализовал более 32х коммерческих проектов — от лендинговых динамических страниц до полнофункциональных платформ электронной коммерции и сложных CRM-систем.&lt;/p&gt;&#xA;&lt;p&gt;Специализируюсь на написании чистого и поддерживаемого кода, оптимизации производительности баз данных и создании качественных интеграций со сторонними сервисами, которые приносят реальную пользу бизнесу.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Обо мне</title>
       <link>https://yegorov.github.io/ru/about/</link>
