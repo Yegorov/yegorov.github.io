@@ -6,8 +6,50 @@
     <description>Recent content in Tags on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:00:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Docs</title>
+      <link>https://yegorov.github.io/tags/docs/</link>
+      <pubDate>Thu, 24 Dec 2026 09:17:26 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/docs/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Guide</title>
+      <link>https://yegorov.github.io/tags/guide/</link>
+      <pubDate>Thu, 24 Dec 2026 09:17:26 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/guide/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rubocop</title>
+      <link>https://yegorov.github.io/tags/rubocop/</link>
+      <pubDate>Thu, 24 Dec 2026 09:17:26 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/rubocop/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ruby</title>
+      <link>https://yegorov.github.io/tags/ruby/</link>
+      <pubDate>Thu, 24 Dec 2026 09:17:26 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/ruby/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>RubyLinks</title>
+      <link>https://yegorov.github.io/tags/rubylinks/</link>
+      <pubDate>Thu, 24 Dec 2026 09:17:26 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/rubylinks/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Style</title>
+      <link>https://yegorov.github.io/tags/style/</link>
+      <pubDate>Thu, 24 Dec 2026 09:17:26 +0000</pubDate>
+      <guid>https://yegorov.github.io/tags/style/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Application</title>
       <link>https://yegorov.github.io/tags/application/</link>
@@ -34,13 +76,6 @@
       <link>https://yegorov.github.io/tags/rake/</link>
       <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/rake/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Ruby</title>
-      <link>https://yegorov.github.io/tags/ruby/</link>
-      <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
-      <guid>https://yegorov.github.io/tags/ruby/</guid>
       <description></description>
     </item>
     <item>
@@ -1234,13 +1269,6 @@
       <description></description>
     </item>
     <item>
-      <title>RubyLinks</title>
-      <link>https://yegorov.github.io/tags/rubylinks/</link>
-      <pubDate>Wed, 13 May 2026 07:58:47 +0000</pubDate>
-      <guid>https://yegorov.github.io/tags/rubylinks/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Contribution</title>
       <link>https://yegorov.github.io/tags/contribution/</link>
       <pubDate>Fri, 08 May 2026 07:14:38 +0000</pubDate>
@@ -1875,13 +1903,6 @@
       <link>https://yegorov.github.io/tags/apidock/</link>
       <pubDate>Thu, 15 Jan 2026 05:30:01 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/apidock/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Docs</title>
-      <link>https://yegorov.github.io/tags/docs/</link>
-      <pubDate>Thu, 15 Jan 2026 05:30:01 +0000</pubDate>
-      <guid>https://yegorov.github.io/tags/docs/</guid>
       <description></description>
     </item>
     <item>
