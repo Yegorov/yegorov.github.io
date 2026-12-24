@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Guide on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/guide/</link>
+    <description>Recent content in Guide on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/guide/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Руководства по стилю языка Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/ruby-style-guides/</link>
+      <pubDate>Thu, 24 Dec 2026 09:17:26 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/ruby-style-guides/</guid>
+      <description>&lt;p&gt;Чтобы не забыть, как правильно писать код на Ruby, я периодически заглядываю в руководства по оформлению кода.&lt;/p&gt;&#xA;&lt;p&gt;Мне кажется, мода на подобные стайлгайды в блогах и репозиториях начала расти именно благодаря экосистеме Ruby. Немаловажную роль они играют и по сей день, ведь написаны людьми и для людей.&lt;/p&gt;&#xA;&lt;p&gt;Поэтому я собрал из своих закладок 9 самых крутых руководств по стилю Ruby, с которыми советую ознакомиться и вам:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/rubocop/ruby-style-guide&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/rubocop/ruby-style-guide&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/cookpad/global-style-guides/tree/main/ruby&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/cookpad/global-style-guides/tree/main/ruby&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/cookpad/styleguide/blob/master/ruby.en.md&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/cookpad/styleguide/blob/master/ruby.en.md&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/airbnb/ruby&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/airbnb/ruby&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/github/rubocop-github/blob/main/STYLEGUIDE.md&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/github/rubocop-github/blob/main/STYLEGUIDE.md&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/Shopify/ruby-style-guide&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/Shopify/ruby-style-guide&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/thoughtbot/guides/tree/main/ruby&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/thoughtbot/guides/tree/main/ruby&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/leahneukirchen/styleguide/blob/master/RUBY-STYLE&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/leahneukirchen/styleguide/blob/master/RUBY-STYLE&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://relishapp.com/womply/ruby-style-guide/docs&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://relishapp.com/womply/ruby-style-guide/docs&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;А какими руководствами по стилю кода пользовались вы?&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

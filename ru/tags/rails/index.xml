@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rails on Артем Егоров</title>
+    <link>http://localhost:1313/ru/tags/rails/</link>
+    <description>Recent content in Rails on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Thu, 10 Dec 2026 13:00:32 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/ru/tags/rails/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Тест</title>
+      <link>http://localhost:1313/ru/notes/test/</link>
+      <pubDate>Thu, 10 Dec 2026 13:00:32 +0000</pubDate>
+      <guid>http://localhost:1313/ru/notes/test/</guid>
+      <description>&lt;p&gt;Проверка страницы&lt;/p&gt;&#xA;&lt;p&gt;+++&#xA;title = &amp;ldquo;Заметки&amp;rdquo;&#xA;url = &amp;ldquo;/notes/&amp;rdquo;&#xA;+++&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

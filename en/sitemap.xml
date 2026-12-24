@@ -17,27 +17,100 @@
   </url><url>
     <loc>https://yegorov.github.io/tags/docs/</loc>
     <lastmod>2026-12-24T09:17:26+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/docs/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/docs/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/guide/</loc>
     <lastmod>2026-12-24T09:17:26+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/guide/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/guide/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/</loc>
     <lastmod>2026-12-24T09:17:26+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/rubocop/</loc>
     <lastmod>2026-12-24T09:17:26+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/rubocop/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/rubocop/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/ruby/</loc>
     <lastmod>2026-12-24T09:17:26+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/ruby/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/ruby/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/ruby-style-guides/</loc>
     <lastmod>2026-12-24T09:17:26+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/tags/rubylinks/</loc>
     <lastmod>2026-12-24T09:17:26+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/rubylinks/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/rubylinks/"
+                />
+  </url><url>
+    <loc>https://yegorov.github.io/ru/</loc>
+    <lastmod>2026-12-24T09:17:26+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/tags/style/</loc>
     <lastmod>2026-12-24T09:17:26+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/style/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/style/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/</loc>
     <lastmod>2026-12-24T09:17:26+00:00</lastmod>
@@ -51,6 +124,12 @@
                 hreflang="en"
                 href="https://yegorov.github.io/tags/"
                 />
+  </url><url>
+    <loc>https://yegorov.github.io/ru/notes/</loc>
+    <lastmod>2026-12-24T09:17:26+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/ru/notes/ruby-style-guides/</loc>
+    <lastmod>2026-12-24T09:17:26+00:00</lastmod>
   </url><url>
     <loc>https://yegorov.github.io/tags/application/</loc>
     <lastmod>2026-12-17T09:00:08+00:00</lastmod>
