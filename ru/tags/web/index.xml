@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Web on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/web/</link>
+    <description>Recent content in Web on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/web/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rack - интерфейс веб-сервера в Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/rack-web-server-interface-in-ruby/</link>
+      <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/rack-web-server-interface-in-ruby/</guid>
+      <description>&lt;p&gt;Одна из самых часто путаемых библиотек в Ruby - это серверный веб-интерфейс &lt;a href=&#34;https://rack.github.io/rack/main/index.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rack&lt;/a&gt;. Согласитесь, каждый, кто начинал изучать Ruby (особенно если это был ваш первый скриптовый язык) и веб-разработку, поначалу путал Rack с Rake.&lt;/p&gt;&#xA;&lt;p&gt;Если в двух словах, это интерфейс, который своим простым протоколом связывает ваше Ruby-приложение (обычно написанное на каком-нибудь фреймворке) с веб-сервером. Сам интерфейс на самом деле простой: это любой вызываемый (callable) объект - класс или экземпляр класса с методом &lt;code&gt;call&lt;/code&gt;, анонимная функция (&lt;code&gt;lambda&lt;/code&gt;) или &lt;code&gt;Proc&lt;/code&gt;, - который принимает один аргумент env (хеш) и возвращает массив из трех элементов: код статуса, хеш заголовков и тело ответа.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

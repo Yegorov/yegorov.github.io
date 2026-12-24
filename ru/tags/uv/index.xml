@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Uv on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/uv/</link>
+    <description>Recent content in Uv on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/uv/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Используйте uv для установки Ansible</title>
+      <link>https://yegorov.github.io/ru/notes/use-uv-for-install-ansible/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/use-uv-for-install-ansible/</guid>
+      <description>&lt;p&gt;Встречали такое сообщение (см. скриншот) при глобальной установке пакета в Python? Я несколько недель назад столкнулся с ним и решил подойти к этому серьёзно — разобраться раз и навсегда. Если в двух словах, это сообщение предупреждает, что не стоит ставить пакеты глобально в систему. Можно использовать &lt;a href=&#34;https://pipx.pypa.io/stable/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;pipx&lt;/code&gt;&lt;/a&gt;, если пакет подходит под вашу текущую системную версию Python, или указать нужную версию интерпретатора в &lt;a href=&#34;https://docs.astral.sh/uv/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;uv&lt;/code&gt;&lt;/a&gt; при установке инструмента.&lt;/p&gt;&#xA;&lt;p&gt;Я настоятельно рекомендую ознакомиться с &lt;a href=&#34;https://yegorov.github.io/posts/easy-installation-ansible-with-uv/&#34; &gt;моей статьей&lt;/a&gt;, в которой подробно описал свой опыт установки Ansible.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

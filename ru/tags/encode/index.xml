@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Encode on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/encode/</link>
+    <description>Recent content in Encode on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/encode/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Кодировка текста в Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/text-encoding-in-ruby/</link>
+      <pubDate>Thu, 26 Nov 2026 09:24:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/text-encoding-in-ruby/</guid>
+      <description>&lt;p&gt;Если вы часто работаете с текстами, особенно занимаетесь парсингом данных, то у вас наверняка возникали проблемы с кодировками. В большинстве случаев происходит следующее: вы получаете текст от парсера в бинарной кодировке (ASCII-8BIT), и для дальнейшего разбора вам необходимо перевести его в UTF-8.&lt;/p&gt;&#xA;&lt;p&gt;В Ruby для этого нужно просто вызвать метод &lt;a href=&#34;https://docs.ruby-lang.org/en/master/String.html#method-i-encode&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;String#encode&lt;/code&gt;&lt;/a&gt;. Но если в тексте есть битые символы, вы получите исключение наподобие такого: &lt;code&gt;&#39;String#encode&#39;: &amp;quot;\xEF&amp;quot; from ASCII-8BIT to UTF-8 (Encoding::UndefinedConversionError)&lt;/code&gt;. Чтобы убрать байты, которые не удается перекодировать, вызовите метод &lt;code&gt;encode&lt;/code&gt; с аргументом &lt;code&gt;replace: &#39;&#39;&lt;/code&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

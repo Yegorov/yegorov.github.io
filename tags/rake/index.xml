@@ -6,7 +6,7 @@
     <description>Recent content in Rake on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:00:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/rake/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Rack - web server interface in Ruby</title>
@@ -16,11 +16,25 @@
       <description>&lt;p&gt;One of the most commonly confused libraries in Ruby is the web server interface &lt;a href=&#34;https://rack.github.io/rack/main/index.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rack&lt;/a&gt;. Admit it - anyone who started learning Ruby (especially if it was your first scripting language) and web development mixed up Rack and Rake at first.&lt;/p&gt;&#xA;&lt;p&gt;In short, it&amp;rsquo;s an interface that connects your Ruby application (usually built on a framework) to a web server through a simple protocol. The interface itself is straightforward: it&amp;rsquo;s any callable object - a class or instance with a call method, a lambda, or a Proc that takes a single env hash argument and returns a three-element array: the status code, a headers hash, and the response body.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Rack - интерфейс веб-сервера в Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/rack-web-server-interface-in-ruby/</link>
+      <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/rack-web-server-interface-in-ruby/</guid>
+      <description>&lt;p&gt;Одна из самых часто путаемых библиотек в Ruby - это серверный веб-интерфейс &lt;a href=&#34;https://rack.github.io/rack/main/index.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rack&lt;/a&gt;. Согласитесь, каждый, кто начинал изучать Ruby (особенно если это был ваш первый скриптовый язык) и веб-разработку, поначалу путал Rack с Rake.&lt;/p&gt;&#xA;&lt;p&gt;Если в двух словах, это интерфейс, который своим простым протоколом связывает ваше Ruby-приложение (обычно написанное на каком-нибудь фреймворке) с веб-сервером. Сам интерфейс на самом деле простой: это любой вызываемый (callable) объект - класс или экземпляр класса с методом &lt;code&gt;call&lt;/code&gt;, анонимная функция (&lt;code&gt;lambda&lt;/code&gt;) или &lt;code&gt;Proc&lt;/code&gt;, - который принимает один аргумент env (хеш) и возвращает массив из трех элементов: код статуса, хеш заголовков и тело ответа.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Rake build utility</title>
       <link>https://yegorov.github.io/notes/rake-build-utility/</link>
       <pubDate>Thu, 12 Nov 2026 08:50:47 +0000</pubDate>
       <guid>https://yegorov.github.io/notes/rake-build-utility/</guid>
       <description>&lt;p&gt;&lt;a href=&#34;https://ruby.github.io/rake/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rake&lt;/a&gt; is one of the best tools created in Ruby and widely used for running scripts. In my opinion, its beautiful DSL inspired the creation of other projects, like &lt;a href=&#34;https://capistranorb.com/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Capistrano&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;While Rake is mostly used for running build scripts, code checks, and tests, I believe it can also be used to some extent for running business tasks related to your project.&lt;/p&gt;&#xA;&lt;p&gt;But there is one thing to keep in mind when writing your scripts: avoid exceeding 10-15 lines of code inside a task block. If your logic doesn&amp;rsquo;t fit within this limit, you can create a separate class to be used inside the task. Just make sure to place this class inside a namespace, because once loaded by the interpreter, it becomes globally available.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Утилита сборки Rake</title>
+      <link>https://yegorov.github.io/ru/notes/rake-build-utility/</link>
+      <pubDate>Thu, 12 Nov 2026 08:50:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/rake-build-utility/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://ruby.github.io/rake/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rake&lt;/a&gt; - один из лучших инструментов, созданных на языке Ruby и широко используемых для запуска скриптов. На мой взгляд, его красивый DSL вдохновил создание других проектов, например &lt;a href=&#34;https://capistranorb.com/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Capistrano&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Хоть в большинстве случаев Rake используется для запуска скриптов сборки, проверок кода и тестов, я считаю, что его в какой-то мере можно использовать и для запуска бизнес-задач, связанных с вашим проектом.&lt;/p&gt;&#xA;&lt;p&gt;Но есть один момент, который нужно учитывать при написании своих скриптов: не превышать количество строк (до 10–15) в блоке задачи. Если ваша логика не вмещается в это ограничение, вы можете создать отдельный класс, который будет использоваться в задаче. Этот класс обязательно нужно поместить внутрь какого-либо неймспейса, так как после загрузки интерпретатором он станет доступен глобально.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Contribution to Rake</title>

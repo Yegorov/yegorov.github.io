@@ -6,7 +6,7 @@
     <description>Recent content in TextSection on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 01 Oct 2026 10:21:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/textsection/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Text data section in Ruby</title>
@@ -14,6 +14,13 @@
       <pubDate>Thu, 01 Oct 2026 10:21:10 +0000</pubDate>
       <guid>https://yegorov.github.io/notes/text-data-section-in-ruby/</guid>
       <description>&lt;p&gt;If you code in Ruby, you can discover new features practically every day.&#xA;For instance, one of the coolest features I stumbled upon in the documentation just a few days ago (despite writing Ruby for over 10 years!) is that you can embed text data directly inside your source file.&#xA;All you need to do is place an &lt;code&gt;__END__&lt;/code&gt; marker at the bottom of the file. Anything you write after that line can be read right out of the &lt;a href=&#34;https://docs.ruby-lang.org/en/master/Object.html#DATA&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;DATA&lt;/code&gt;&lt;/a&gt; object inside the same source file.&#xA;Under the hood, the &lt;code&gt;DATA&lt;/code&gt; constant is simply an open &lt;a href=&#34;https://docs.ruby-lang.org/en/master/File.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;file stream&lt;/a&gt; of your current (entrypoint) file in read-only mode, with its pointer positioned immediately after the &lt;code&gt;__END__&lt;/code&gt; line.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Секция текстовых данных в коде Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/text-data-section-in-ruby/</link>
+      <pubDate>Thu, 01 Oct 2026 10:21:10 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/text-data-section-in-ruby/</guid>
+      <description>&lt;p&gt;Если вы программируете на языке Ruby, то с каждым днем можете открывать для себя все новые и новые его возможности.&lt;/p&gt;&#xA;&lt;p&gt;Например, одна из самых крутых особенностей, о которой я узнал из документации несколько дней назад (хотя при этом использую Ruby уже более 10 лет), заключается в том, что вы можете добавить в исходный код секцию текстовых данных.&lt;/p&gt;&#xA;&lt;p&gt;Для этого вам нужно в конце файла добавить маркер &lt;code&gt;__END__&lt;/code&gt;, и начиная с новой строки вы можете писать любой текст, который затем прочитаете из объекта &lt;a href=&#34;https://docs.ruby-lang.org/en/master/Object.html#DATA&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;DATA&lt;/code&gt;&lt;/a&gt; в этом же файле.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

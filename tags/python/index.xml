@@ -6,7 +6,7 @@
     <description>Recent content in Python on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:46:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/python/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Use uv for install Ansible</title>
@@ -14,6 +14,13 @@
       <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
       <guid>https://yegorov.github.io/notes/use-uv-for-install-ansible/</guid>
       <description>&lt;p&gt;Have you ever run into this message (see screenshot) when trying to install a Python package globally? I hit it a few weeks ago and decided to dig in and sort it out once and for all. In short, it warns you against installing packages directly into your global system environment. Instead, you can use &lt;a href=&#34;https://pipx.pypa.io/stable/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;pipx&lt;/code&gt;&lt;/a&gt; if the package works with your system Python, or specify the exact interpreter version you need in &lt;a href=&#34;https://docs.astral.sh/uv/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;uv&lt;/code&gt;&lt;/a&gt; when installing a tool.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Используйте uv для установки Ansible</title>
+      <link>https://yegorov.github.io/ru/notes/use-uv-for-install-ansible/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/use-uv-for-install-ansible/</guid>
+      <description>&lt;p&gt;Встречали такое сообщение (см. скриншот) при глобальной установке пакета в Python? Я несколько недель назад столкнулся с ним и решил подойти к этому серьёзно — разобраться раз и навсегда. Если в двух словах, это сообщение предупреждает, что не стоит ставить пакеты глобально в систему. Можно использовать &lt;a href=&#34;https://pipx.pypa.io/stable/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;pipx&lt;/code&gt;&lt;/a&gt;, если пакет подходит под вашу текущую системную версию Python, или указать нужную версию интерпретатора в &lt;a href=&#34;https://docs.astral.sh/uv/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;uv&lt;/code&gt;&lt;/a&gt; при установке инструмента.&lt;/p&gt;&#xA;&lt;p&gt;Я настоятельно рекомендую ознакомиться с &lt;a href=&#34;https://yegorov.github.io/posts/easy-installation-ansible-with-uv/&#34; &gt;моей статьей&lt;/a&gt;, в которой подробно описал свой опыт установки Ansible.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Easy installation Ansible with UV</title>

@@ -50,5 +50,439 @@
       <guid>https://yegorov.github.io/ru/tags/style/</guid>
       <description></description>
     </item>
+    <item>
+      <title>Application</title>
+      <link>https://yegorov.github.io/ru/tags/application/</link>
+      <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/application/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>HTTP</title>
+      <link>https://yegorov.github.io/ru/tags/http/</link>
+      <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/http/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rack</title>
+      <link>https://yegorov.github.io/ru/tags/rack/</link>
+      <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/rack/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rake</title>
+      <link>https://yegorov.github.io/ru/tags/rake/</link>
+      <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/rake/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Server</title>
+      <link>https://yegorov.github.io/ru/tags/server/</link>
+      <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/server/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Web</title>
+      <link>https://yegorov.github.io/ru/tags/web/</link>
+      <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/web/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ansible</title>
+      <link>https://yegorov.github.io/ru/tags/ansible/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/ansible/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pip</title>
+      <link>https://yegorov.github.io/ru/tags/pip/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/pip/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pipx</title>
+      <link>https://yegorov.github.io/ru/tags/pipx/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/pipx/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Python</title>
+      <link>https://yegorov.github.io/ru/tags/python/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/python/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Uv</title>
+      <link>https://yegorov.github.io/ru/tags/uv/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/uv/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Venv</title>
+      <link>https://yegorov.github.io/ru/tags/venv/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/venv/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Virtualenv</title>
+      <link>https://yegorov.github.io/ru/tags/virtualenv/</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/virtualenv/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CLI</title>
+      <link>https://yegorov.github.io/ru/tags/cli/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/cli/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>DependencyInjection</title>
+      <link>https://yegorov.github.io/ru/tags/dependencyinjection/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/dependencyinjection/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>IO</title>
+      <link>https://yegorov.github.io/ru/tags/io/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/io/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MethodInjection</title>
+      <link>https://yegorov.github.io/ru/tags/methodinjection/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/methodinjection/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Stdout</title>
+      <link>https://yegorov.github.io/ru/tags/stdout/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/stdout/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Test</title>
+      <link>https://yegorov.github.io/ru/tags/test/</link>
+      <pubDate>Thu, 10 Dec 2026 08:57:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/test/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Array</title>
+      <link>https://yegorov.github.io/ru/tags/array/</link>
+      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/array/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Literal</title>
+      <link>https://yegorov.github.io/ru/tags/literal/</link>
+      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/literal/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Percent</title>
+      <link>https://yegorov.github.io/ru/tags/percent/</link>
+      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/percent/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>String</title>
+      <link>https://yegorov.github.io/ru/tags/string/</link>
+      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/string/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Symbol</title>
+      <link>https://yegorov.github.io/ru/tags/symbol/</link>
+      <pubDate>Thu, 03 Dec 2026 09:06:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/symbol/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ASCII</title>
+      <link>https://yegorov.github.io/ru/tags/ascii/</link>
+      <pubDate>Thu, 26 Nov 2026 09:24:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/ascii/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Binary</title>
+      <link>https://yegorov.github.io/ru/tags/binary/</link>
+      <pubDate>Thu, 26 Nov 2026 09:24:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/binary/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Encode</title>
+      <link>https://yegorov.github.io/ru/tags/encode/</link>
+      <pubDate>Thu, 26 Nov 2026 09:24:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/encode/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Encoding</title>
+      <link>https://yegorov.github.io/ru/tags/encoding/</link>
+      <pubDate>Thu, 26 Nov 2026 09:24:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/encoding/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>UTF-8</title>
+      <link>https://yegorov.github.io/ru/tags/utf-8/</link>
+      <pubDate>Thu, 26 Nov 2026 09:24:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/utf-8/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Bash</title>
+      <link>https://yegorov.github.io/ru/tags/bash/</link>
+      <pubDate>Thu, 19 Nov 2026 09:34:07 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/bash/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Format</title>
+      <link>https://yegorov.github.io/ru/tags/format/</link>
+      <pubDate>Thu, 19 Nov 2026 09:34:07 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/format/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Heredoc</title>
+      <link>https://yegorov.github.io/ru/tags/heredoc/</link>
+      <pubDate>Thu, 19 Nov 2026 09:34:07 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/heredoc/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Text</title>
+      <link>https://yegorov.github.io/ru/tags/text/</link>
+      <pubDate>Thu, 19 Nov 2026 09:34:07 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/text/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Make</title>
+      <link>https://yegorov.github.io/ru/tags/make/</link>
+      <pubDate>Thu, 12 Nov 2026 08:50:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/make/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rakefile</title>
+      <link>https://yegorov.github.io/ru/tags/rakefile/</link>
+      <pubDate>Thu, 12 Nov 2026 08:50:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/rakefile/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Runner</title>
+      <link>https://yegorov.github.io/ru/tags/runner/</link>
+      <pubDate>Thu, 12 Nov 2026 08:50:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/runner/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Task</title>
+      <link>https://yegorov.github.io/ru/tags/task/</link>
+      <pubDate>Thu, 12 Nov 2026 08:50:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/task/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Data</title>
+      <link>https://yegorov.github.io/ru/tags/data/</link>
+      <pubDate>Thu, 05 Nov 2026 08:59:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/data/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pack</title>
+      <link>https://yegorov.github.io/ru/tags/pack/</link>
+      <pubDate>Thu, 05 Nov 2026 08:59:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/pack/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Unpack</title>
+      <link>https://yegorov.github.io/ru/tags/unpack/</link>
+      <pubDate>Thu, 05 Nov 2026 08:59:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/unpack/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Asterisk</title>
+      <link>https://yegorov.github.io/ru/tags/asterisk/</link>
+      <pubDate>Thu, 29 Oct 2026 08:44:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/asterisk/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Concat</title>
+      <link>https://yegorov.github.io/ru/tags/concat/</link>
+      <pubDate>Thu, 29 Oct 2026 08:44:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/concat/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Destruct</title>
+      <link>https://yegorov.github.io/ru/tags/destruct/</link>
+      <pubDate>Thu, 29 Oct 2026 08:44:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/destruct/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Splat</title>
+      <link>https://yegorov.github.io/ru/tags/splat/</link>
+      <pubDate>Thu, 29 Oct 2026 08:44:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/splat/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Code</title>
+      <link>https://yegorov.github.io/ru/tags/code/</link>
+      <pubDate>Thu, 22 Oct 2026 07:25:04 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/code/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Numbers</title>
+      <link>https://yegorov.github.io/ru/tags/numbers/</link>
+      <pubDate>Thu, 22 Oct 2026 07:25:04 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/numbers/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>OTP</title>
+      <link>https://yegorov.github.io/ru/tags/otp/</link>
+      <pubDate>Thu, 22 Oct 2026 07:25:04 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/otp/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rand</title>
+      <link>https://yegorov.github.io/ru/tags/rand/</link>
+      <pubDate>Thu, 22 Oct 2026 07:25:04 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/rand/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>SecureRandom</title>
+      <link>https://yegorov.github.io/ru/tags/securerandom/</link>
+      <pubDate>Thu, 22 Oct 2026 07:25:04 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/securerandom/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Checksum</title>
+      <link>https://yegorov.github.io/ru/tags/checksum/</link>
+      <pubDate>Tue, 13 Oct 2026 09:26:41 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/checksum/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Digest</title>
+      <link>https://yegorov.github.io/ru/tags/digest/</link>
+      <pubDate>Tue, 13 Oct 2026 09:26:41 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/digest/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>File</title>
+      <link>https://yegorov.github.io/ru/tags/file/</link>
+      <pubDate>Tue, 13 Oct 2026 09:26:41 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/file/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hash</title>
+      <link>https://yegorov.github.io/ru/tags/hash/</link>
+      <pubDate>Tue, 13 Oct 2026 09:26:41 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/hash/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>SHA256</title>
+      <link>https://yegorov.github.io/ru/tags/sha256/</link>
+      <pubDate>Tue, 13 Oct 2026 09:26:41 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/sha256/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Stream</title>
+      <link>https://yegorov.github.io/ru/tags/stream/</link>
+      <pubDate>Tue, 13 Oct 2026 09:26:41 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/stream/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Dir</title>
+      <link>https://yegorov.github.io/ru/tags/dir/</link>
+      <pubDate>Thu, 08 Oct 2026 08:35:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/dir/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Folder</title>
+      <link>https://yegorov.github.io/ru/tags/folder/</link>
+      <pubDate>Thu, 08 Oct 2026 08:35:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/folder/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tempfile</title>
+      <link>https://yegorov.github.io/ru/tags/tempfile/</link>
+      <pubDate>Thu, 08 Oct 2026 08:35:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/tempfile/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Temporary</title>
+      <link>https://yegorov.github.io/ru/tags/temporary/</link>
+      <pubDate>Thu, 08 Oct 2026 08:35:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/temporary/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tmpdir</title>
+      <link>https://yegorov.github.io/ru/tags/tmpdir/</link>
+      <pubDate>Thu, 08 Oct 2026 08:35:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/tmpdir/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Embedded</title>
+      <link>https://yegorov.github.io/ru/tags/embedded/</link>
+      <pubDate>Thu, 01 Oct 2026 10:21:10 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/embedded/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>TextSection</title>
+      <link>https://yegorov.github.io/ru/tags/textsection/</link>
+      <pubDate>Thu, 01 Oct 2026 10:21:10 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/textsection/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>

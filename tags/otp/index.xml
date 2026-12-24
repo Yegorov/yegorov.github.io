@@ -6,7 +6,7 @@
     <description>Recent content in OTP on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 22 Oct 2026 07:25:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/otp/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Generating a random numeric code in Ruby</title>
@@ -14,6 +14,13 @@
       <pubDate>Thu, 22 Oct 2026 07:25:04 +0000</pubDate>
       <guid>https://yegorov.github.io/notes/generating-random-numeric-code-in-ruby/</guid>
       <description>&lt;p&gt;If you work in web development, you&amp;rsquo;ve almost certainly had to generate random numeric codes like OTPs for logins or transaction verifications sent via SMS or email.&#xA;It seems like a straightforward task, and your first instinct might be to reach for &lt;a href=&#34;https://docs.ruby-lang.org/en/master/Kernel.html#method-i-rand&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;Kernel#rand&lt;/code&gt;&lt;/a&gt;. But that method isn&amp;rsquo;t designed for cryptographically secure random numbers, so the &lt;a href=&#34;https://docs.ruby-lang.org/en/master/Random.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;documentation advises&lt;/a&gt; switching to a safer alternative: &lt;a href=&#34;https://docs.ruby-lang.org/en/master/SecureRandom.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;SecureRandom#rand&lt;/code&gt;&lt;/a&gt;.&#xA;Next comes requirements that can vary depending on the use case: do all ten digits need to be included in the code, do you need to exclude certain numbers, or do you need to mix in alphanumeric characters.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Генерация случайного цифрового кода в Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/generating-random-numeric-code-in-ruby/</link>
+      <pubDate>Thu, 22 Oct 2026 07:25:04 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/generating-random-numeric-code-in-ruby/</guid>
+      <description>&lt;p&gt;Если вы занимаетесь веб-разработкой, то у вас наверняка возникала задача сгенерировать случайный цифровой код - например, для входа или подтверждения операции с последующей отправкой по СМС или email.&lt;/p&gt;&#xA;&lt;p&gt;Эта задача довольно простая, и первым делом вы захотите воспользоваться методом &lt;a href=&#34;https://docs.ruby-lang.org/en/master/Kernel.html#method-i-rand&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;Kernel#rand&lt;/code&gt;&lt;/a&gt;. Но данный метод не предназначен для получения криптографически безопасных случайных чисел, и &lt;a href=&#34;https://docs.ruby-lang.org/en/master/Random.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;в документации&lt;/a&gt; рекомендуется заменить его на более безопасную альтернативу - &lt;a href=&#34;https://docs.ruby-lang.org/en/master/SecureRandom.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;SecureRandom#rand&lt;/code&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Следующее требование, которое может меняться в зависимости от ситуации: должны ли все десять цифр присутствовать в коде, есть ли какие-то ограничения на исключение определенных цифр (или, наоборот, нужно добавить буквенные символы).&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,7 @@
     <description>Recent content in Runner on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 12 Nov 2026 08:50:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/runner/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Rake build utility</title>
@@ -14,6 +14,13 @@
       <pubDate>Thu, 12 Nov 2026 08:50:47 +0000</pubDate>
       <guid>https://yegorov.github.io/notes/rake-build-utility/</guid>
       <description>&lt;p&gt;&lt;a href=&#34;https://ruby.github.io/rake/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rake&lt;/a&gt; is one of the best tools created in Ruby and widely used for running scripts. In my opinion, its beautiful DSL inspired the creation of other projects, like &lt;a href=&#34;https://capistranorb.com/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Capistrano&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;While Rake is mostly used for running build scripts, code checks, and tests, I believe it can also be used to some extent for running business tasks related to your project.&lt;/p&gt;&#xA;&lt;p&gt;But there is one thing to keep in mind when writing your scripts: avoid exceeding 10-15 lines of code inside a task block. If your logic doesn&amp;rsquo;t fit within this limit, you can create a separate class to be used inside the task. Just make sure to place this class inside a namespace, because once loaded by the interpreter, it becomes globally available.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Утилита сборки Rake</title>
+      <link>https://yegorov.github.io/ru/notes/rake-build-utility/</link>
+      <pubDate>Thu, 12 Nov 2026 08:50:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/rake-build-utility/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://ruby.github.io/rake/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rake&lt;/a&gt; - один из лучших инструментов, созданных на языке Ruby и широко используемых для запуска скриптов. На мой взгляд, его красивый DSL вдохновил создание других проектов, например &lt;a href=&#34;https://capistranorb.com/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Capistrano&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Хоть в большинстве случаев Rake используется для запуска скриптов сборки, проверок кода и тестов, я считаю, что его в какой-то мере можно использовать и для запуска бизнес-задач, связанных с вашим проектом.&lt;/p&gt;&#xA;&lt;p&gt;Но есть один момент, который нужно учитывать при написании своих скриптов: не превышать количество строк (до 10–15) в блоке задачи. Если ваша логика не вмещается в это ограничение, вы можете создать отдельный класс, который будет использоваться в задаче. Этот класс обязательно нужно поместить внутрь какого-либо неймспейса, так как после загрузки интерпретатором он станет доступен глобально.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Rails runner: export tables row count</title>

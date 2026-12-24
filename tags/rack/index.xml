@@ -6,7 +6,7 @@
     <description>Recent content in Rack on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:00:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/rack/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Rack - web server interface in Ruby</title>
@@ -14,6 +14,13 @@
       <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
       <guid>https://yegorov.github.io/notes/rack-web-server-interface-in-ruby/</guid>
       <description>&lt;p&gt;One of the most commonly confused libraries in Ruby is the web server interface &lt;a href=&#34;https://rack.github.io/rack/main/index.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rack&lt;/a&gt;. Admit it - anyone who started learning Ruby (especially if it was your first scripting language) and web development mixed up Rack and Rake at first.&lt;/p&gt;&#xA;&lt;p&gt;In short, it&amp;rsquo;s an interface that connects your Ruby application (usually built on a framework) to a web server through a simple protocol. The interface itself is straightforward: it&amp;rsquo;s any callable object - a class or instance with a call method, a lambda, or a Proc that takes a single env hash argument and returns a three-element array: the status code, a headers hash, and the response body.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Rack - интерфейс веб-сервера в Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/rack-web-server-interface-in-ruby/</link>
+      <pubDate>Thu, 17 Dec 2026 09:00:08 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/rack-web-server-interface-in-ruby/</guid>
+      <description>&lt;p&gt;Одна из самых часто путаемых библиотек в Ruby - это серверный веб-интерфейс &lt;a href=&#34;https://rack.github.io/rack/main/index.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Rack&lt;/a&gt;. Согласитесь, каждый, кто начинал изучать Ruby (особенно если это был ваш первый скриптовый язык) и веб-разработку, поначалу путал Rack с Rake.&lt;/p&gt;&#xA;&lt;p&gt;Если в двух словах, это интерфейс, который своим простым протоколом связывает ваше Ruby-приложение (обычно написанное на каком-нибудь фреймворке) с веб-сервером. Сам интерфейс на самом деле простой: это любой вызываемый (callable) объект - класс или экземпляр класса с методом &lt;code&gt;call&lt;/code&gt;, анонимная функция (&lt;code&gt;lambda&lt;/code&gt;) или &lt;code&gt;Proc&lt;/code&gt;, - который принимает один аргумент env (хеш) и возвращает массив из трех элементов: код статуса, хеш заголовков и тело ответа.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

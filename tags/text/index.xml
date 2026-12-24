@@ -6,7 +6,7 @@
     <description>Recent content in Text on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 19 Nov 2026 09:34:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/text/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Heredoc in Ruby</title>
@@ -14,6 +14,13 @@
       <pubDate>Thu, 19 Nov 2026 09:34:07 +0000</pubDate>
       <guid>https://yegorov.github.io/notes/heredoc-in-ruby/</guid>
       <description>&lt;p&gt;Formatting multiline text in code using heredoc is far from unusual in scripting languages. Creating a separate variable just to pass it into a method is redundant in most cases. To avoid this in Ruby, you can use a heredoc directly inside a method call.&lt;/p&gt;&#xA;&lt;p&gt;You can check the &lt;a href=&#34;https://docs.ruby-lang.org/en/master/syntax/literals_rdoc.html#label-Here&amp;#43;Document&amp;#43;Literals&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;documentation&lt;/a&gt; for all usage options. What I especially love about this approach is that you can chain formatting methods directly onto the heredoc and even pass multiple blocks sequentially.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Heredoc в Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/heredoc-in-ruby/</link>
+      <pubDate>Thu, 19 Nov 2026 09:34:07 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/heredoc-in-ruby/</guid>
+      <description>&lt;p&gt;В скриптовых языках форматирование многострочного текста в коде с использованием heredoc - далеко не редкость. Создавать отдельную переменную ради того, чтобы передать ее в метод, в большинстве случаев избыточно. Чтобы избежать этого в Ruby, вы можете использовать heredoc непосредственно в вызове метода.&#xA;Ознакомиться со всеми вариантами использования вы можете в &lt;a href=&#34;https://docs.ruby-lang.org/en/master/syntax/literals_rdoc.html#label-Here&amp;#43;Document&amp;#43;Literals&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;документации&lt;/a&gt;. Но мне особенно нравится в этом подходе то, что вы можете вызывать дополнительные методы форматирования для heredoc и передавать несколько таких блоков подряд.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
