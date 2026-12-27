@@ -223,19 +223,6 @@
                 href="https://yegorov.github.io/ru/tags/web/"
                 />
   </url><url>
-    <loc>https://yegorov.github.io/ru/hire/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://yegorov.github.io/hire/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="https://yegorov.github.io/ru/hire/"
-                />
-  </url><url>
     <loc>https://yegorov.github.io/ru/tags/ansible/</loc>
     <lastmod>2026-12-24T09:17:26+00:00</lastmod>
     <xhtml:link
@@ -1638,19 +1625,6 @@
                 rel="alternate"
                 hreflang="ru"
                 href="https://yegorov.github.io/ru/notes/hash-literals-in-ruby-3-1/"
-                />
-  </url><url>
-    <loc>https://yegorov.github.io/ru/about/</loc>
-    <lastmod>2026-05-21T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://yegorov.github.io/about/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru"
-                href="https://yegorov.github.io/ru/about/"
                 />
   </url><url>
     <loc>https://yegorov.github.io/ru/categories/</loc>

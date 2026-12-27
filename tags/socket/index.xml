@@ -6,7 +6,7 @@
     <description>Recent content in Socket on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:29:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Sep 2026 06:30:57 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/socket/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Sending an HTTP request via a TCP socket in Ruby</title>
@@ -14,13 +14,6 @@
       <pubDate>Thu, 17 Sep 2026 06:30:57 +0000</pubDate>
       <guid>https://yegorov.github.io/notes/sending-http-request-via-tcp-socket-in-ruby/</guid>
       <description>&lt;p&gt;What I enjoy most about programming in Ruby is how concisely and effortlessly you can manage low-level concepts like TCP sockets.&#xA;If you want to get a better grasp on how HTTP actually works under the hood, I highly recommend trying to build a simple GET request yourself without relying on any HTTP client (not even Net::HTTP) - just pure TCPSocket and IO. In short, all you need to do is construct the request headers correctly and stream the socket response into a buffer until you hit the EOF marker.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Отправка HTTP-запроса через TCP-сокет в Ruby</title>
-      <link>https://yegorov.github.io/ru/notes/sending-http-request-via-tcp-socket-in-ruby/</link>
-      <pubDate>Thu, 17 Sep 2026 06:30:57 +0000</pubDate>
-      <guid>https://yegorov.github.io/ru/notes/sending-http-request-via-tcp-socket-in-ruby/</guid>
-      <description>&lt;p&gt;Больше всего мне доставляет удовольствие в программировании на Ruby то, что вы можете лаконично и просто управлять сложными низкоуровневыми вещами, такими как TCP-сокеты. Чтобы лучше разобраться в протоколе HTTP, я советую попробовать вам самим выполнить простой GET-запрос, не используя при этом никакой HTTP-клиент (даже Net::HTTP), а только с помощью класса TCPSocket и модуля IO. Если в двух словах, то вам нужно корректно составить заголовок запроса и выполнить чтение из сокета в буфер до маркера EOF.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

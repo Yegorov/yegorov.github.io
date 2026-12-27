@@ -6,42 +6,6 @@
     <description>Recent content in Series on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 12:00:00 +0300</lastBuildDate>
     <atom:link href="https://yegorov.github.io/series/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Ssl-Cert</title>
-      <link>https://yegorov.github.io/series/ssl-cert/</link>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/series/ssl-cert/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Github-How-To</title>
-      <link>https://yegorov.github.io/series/github-how-to/</link>
-      <pubDate>Sun, 02 Nov 2025 22:25:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/series/github-how-to/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Rvm</title>
-      <link>https://yegorov.github.io/series/rvm/</link>
-      <pubDate>Sun, 25 Feb 2024 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/series/rvm/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Mailcatcher</title>
-      <link>https://yegorov.github.io/series/mailcatcher/</link>
-      <pubDate>Tue, 21 Apr 2020 22:45:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/series/mailcatcher/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Getting-Started</title>
-      <link>https://yegorov.github.io/series/getting-started/</link>
-      <pubDate>Mon, 20 Apr 2020 23:47:56 +0300</pubDate>
-      <guid>https://yegorov.github.io/series/getting-started/</guid>
-      <description></description>
-    </item>
   </channel>
 </rss>

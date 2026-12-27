@@ -6,7 +6,7 @@
     <description>Recent content in Tags on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:29:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Docs</title>
@@ -254,55 +254,6 @@
       <description></description>
     </item>
     <item>
-      <title>Acme</title>
-      <link>https://yegorov.github.io/tags/acme/</link>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/acme/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Cert</title>
-      <link>https://yegorov.github.io/tags/cert/</link>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/cert/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Certbot</title>
-      <link>https://yegorov.github.io/tags/certbot/</link>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/certbot/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Lego</title>
-      <link>https://yegorov.github.io/tags/lego/</link>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/lego/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Letsencrypt</title>
-      <link>https://yegorov.github.io/tags/letsencrypt/</link>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/letsencrypt/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Ssl</title>
-      <link>https://yegorov.github.io/tags/ssl/</link>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/ssl/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Tls</title>
-      <link>https://yegorov.github.io/tags/tls/</link>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/tls/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Bash</title>
       <link>https://yegorov.github.io/tags/bash/</link>
       <pubDate>Thu, 19 Nov 2026 09:34:07 +0000</pubDate>
@@ -328,20 +279,6 @@
       <link>https://yegorov.github.io/tags/text/</link>
       <pubDate>Thu, 19 Nov 2026 09:34:07 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/text/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Openssl</title>
-      <link>https://yegorov.github.io/tags/openssl/</link>
-      <pubDate>Mon, 16 Nov 2026 19:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/openssl/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Selfsigned</title>
-      <link>https://yegorov.github.io/tags/selfsigned/</link>
-      <pubDate>Mon, 16 Nov 2026 19:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/selfsigned/</guid>
       <description></description>
     </item>
     <item>
@@ -1276,7 +1213,7 @@
       <description></description>
     </item>
     <item>
-      <title>Github</title>
+      <title>GitHub</title>
       <link>https://yegorov.github.io/tags/github/</link>
       <pubDate>Fri, 08 May 2026 07:14:38 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/github/</guid>
@@ -1773,7 +1710,7 @@
       <description></description>
     </item>
     <item>
-      <title>Rvm</title>
+      <title>RVM</title>
       <link>https://yegorov.github.io/tags/rvm/</link>
       <pubDate>Mon, 02 Mar 2026 13:07:27 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/rvm/</guid>
@@ -1952,41 +1889,6 @@
       <link>https://yegorov.github.io/tags/stub/</link>
       <pubDate>Wed, 07 Jan 2026 11:16:20 +0000</pubDate>
       <guid>https://yegorov.github.io/tags/stub/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Til</title>
-      <link>https://yegorov.github.io/tags/til/</link>
-      <pubDate>Fri, 12 Sep 2025 10:05:42 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/til/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Vagrant</title>
-      <link>https://yegorov.github.io/tags/vagrant/</link>
-      <pubDate>Sun, 25 Feb 2024 12:00:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/vagrant/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Action_mailer</title>
-      <link>https://yegorov.github.io/tags/action_mailer/</link>
-      <pubDate>Tue, 21 Apr 2020 22:45:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/action_mailer/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Mailcatcher</title>
-      <link>https://yegorov.github.io/tags/mailcatcher/</link>
-      <pubDate>Tue, 21 Apr 2020 22:45:00 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/mailcatcher/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Hugo</title>
-      <link>https://yegorov.github.io/tags/hugo/</link>
-      <pubDate>Mon, 20 Apr 2020 23:47:56 +0300</pubDate>
-      <guid>https://yegorov.github.io/tags/hugo/</guid>
       <description></description>
     </item>
   </channel>
