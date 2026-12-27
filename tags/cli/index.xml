@@ -6,7 +6,7 @@
     <description>Recent content in CLI on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:17:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:29:25 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/cli/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>The stdout constant and variable in Ruby</title>
@@ -28,6 +28,13 @@
       <pubDate>Thu, 24 Sep 2026 08:31:46 +0000</pubDate>
       <guid>https://yegorov.github.io/notes/use-optionparser-in-ruby/</guid>
       <description>&lt;p&gt;If you need to build a command-line tool with flag parsing and can&amp;rsquo;t decide on the right ecosystem, give Ruby a look.&#xA;You don&amp;rsquo;t even need to pull in third-party gems to get started - &lt;a href=&#34;https://docs.ruby-lang.org/en/master/OptionParser.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;OptionParser&lt;/a&gt; is built right into the standard library. All it takes is defining your help message and declaring your flags with its expressive block syntax.&#xA;Take a look at the snippet above - it&amp;rsquo;s remarkable how clean and readable CLI flag declarations look using &lt;a href=&#34;https://docs.ruby-lang.org/en/master/optparse/tutorial_rdoc.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;OptionParser&amp;rsquo;s DSL&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Использование OptionParser в Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/use-optionparser-in-ruby/</link>
+      <pubDate>Thu, 24 Sep 2026 08:31:46 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/use-optionparser-in-ruby/</guid>
+      <description>&lt;p&gt;Если вам нужно реализовать консольную утилиту с поддержкой опций и вы не можете выбрать подходящий инструмент, я советую вам сделать выбор в пользу Ruby. Чтобы начать, вам не нужно устанавливать сторонние гемы, так как &lt;a href=&#34;https://docs.ruby-lang.org/en/master/OptionParser.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;OptionParser&lt;/code&gt;&lt;/a&gt; уже входит в стандартную библиотеку. Все, что вам нужно - это описать справку (вариант использования для справки) и обозначить параметры вашей утилиты.&lt;/p&gt;&#xA;&lt;p&gt;Просто взгляните на пример выше и посмотрите, как красиво и лаконично выглядит описание параметров с помощью &lt;a href=&#34;https://docs.ruby-lang.org/en/master/optparse/tutorial_rdoc.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;DSL OptionParser&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

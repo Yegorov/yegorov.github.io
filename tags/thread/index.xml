@@ -6,7 +6,7 @@
     <description>Recent content in Thread on Artem Yegorov</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 13 Aug 2026 08:49:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:29:25 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/tags/thread/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Mutex vs Monitor in Ruby</title>
@@ -14,6 +14,13 @@
       <pubDate>Thu, 13 Aug 2026 08:49:09 +0000</pubDate>
       <guid>https://yegorov.github.io/notes/mutex-vs-monitor-in-ruby/</guid>
       <description>&lt;p&gt;If you are developing a multithreaded application, you should be aware that access to shared resources must be protected by a lock.&#xA;In Ruby, this is most commonly handled using &lt;a href=&#34;https://docs.ruby-lang.org/en/master/Thread/Mutex.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mutex&lt;/a&gt;, which creates an exclusive lock so that only one thread - the one that acquired the lock - can access the resource.&#xA;However, even with a mutex, you can still run into a deadlock - for instance, if you use recursion and attempt to re-acquire an already held lock within the same thread:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Мьютекс или Монитор в Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/mutex-vs-monitor-in-ruby/</link>
+      <pubDate>Thu, 13 Aug 2026 08:49:09 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/mutex-vs-monitor-in-ruby/</guid>
+      <description>&lt;p&gt;Если вы разрабатываете многопоточную программу, то вы должны быть в курсе, что доступ к общим ресурсам необходимо защищать замком.&#xA;В Ruby для этого в большинстве случаев используют &lt;a href=&#34;https://docs.ruby-lang.org/en/master/Thread/Mutex.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Mutex&lt;/a&gt;, с помощью которого как раз и создают эксклюзивную блокировку: доступ к ресурсу получает только один поток, который эту блокировку захватил.&lt;/p&gt;&#xA;&lt;p&gt;Но даже и в этом случае вы можете получить взаимную блокировку - например, если будете использовать рекурсию и попытаетесь повторно захватить уже заблокированный замок тем же самым потоком:&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

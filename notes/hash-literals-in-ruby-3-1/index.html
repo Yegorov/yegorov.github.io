@@ -186,8 +186,6 @@
           
           
             
-          
-            
               
                 <li class="navigation-item menu-separator">
                   <span>|</span>
@@ -195,7 +193,7 @@
                 
               
               <li class="navigation-item">
-                <a href="/ru/">Russian</a>
+                <a href="/ru/notes/hash-literals-in-ruby-3-1/">Russian</a>
               </li>
             
           
@@ -301,23 +299,23 @@
           <img src="/images/notes/20260806_hash_literals_in_ruby_3_1.png" alt="Featured image"/>
         
         <p>Starting with Ruby 3.1, you can <a href="https://rubyreferences.github.io/rubychanges/3.1.html#values-in-hash-literals-and-keyword-arguments-can-be-omitted"  class="external-link" target="_blank" rel="noopener">omit values in hash literals</a>, meaning you can write:</p>
-<pre tabindex="0"><code>a = &#39;some value&#39;
-b = &#39;other value&#39;
-h = { a:, b: }
-</code></pre><p>In my opinion, this is one of the coolest syntax features, and I use it all the time when building apps.
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-ruby" data-lang="ruby"><span class="line"><span class="cl"><span class="n">a</span> <span class="o">=</span> <span class="s1">&#39;some value&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="n">b</span> <span class="o">=</span> <span class="s1">&#39;other value&#39;</span>
+</span></span><span class="line"><span class="cl"><span class="n">h</span> <span class="o">=</span> <span class="p">{</span> <span class="ss">a</span><span class="p">:,</span> <span class="ss">b</span><span class="p">:</span> <span class="p">}</span>
+</span></span></code></pre></div><p>In my opinion, this is one of the coolest syntax features, and I use it all the time when building apps.
 However, I almost always catch myself asking: should you always name block variables to match the hash key?</p>
-<pre tabindex="0"><code># 1.
-1.upto(10).each do |value|
-  hash = { value: }
-  # other code
-end
-
-# 2.
-1.upto(10).each do |i|
-  hash = { value: i }
-  # other code
-end
-</code></pre><p>Have you ever thought about this trade-off? Which style do you prefer?</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-ruby" data-lang="ruby"><span class="line"><span class="cl"><span class="c1"># 1.</span>
+</span></span><span class="line"><span class="cl"><span class="mi">1</span><span class="o">.</span><span class="n">upto</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="o">.</span><span class="n">each</span> <span class="k">do</span> <span class="o">|</span><span class="n">value</span><span class="o">|</span>
+</span></span><span class="line"><span class="cl">  <span class="nb">hash</span> <span class="o">=</span> <span class="p">{</span> <span class="ss">value</span><span class="p">:</span> <span class="p">}</span>
+</span></span><span class="line"><span class="cl">  <span class="c1"># other code</span>
+</span></span><span class="line"><span class="cl"><span class="k">end</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># 2.</span>
+</span></span><span class="line"><span class="cl"><span class="mi">1</span><span class="o">.</span><span class="n">upto</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="o">.</span><span class="n">each</span> <span class="k">do</span> <span class="o">|</span><span class="n">i</span><span class="o">|</span>
+</span></span><span class="line"><span class="cl">  <span class="nb">hash</span> <span class="o">=</span> <span class="p">{</span> <span class="ss">value</span><span class="p">:</span> <span class="n">i</span> <span class="p">}</span>
+</span></span><span class="line"><span class="cl">  <span class="c1"># other code</span>
+</span></span><span class="line"><span class="cl"><span class="k">end</span>
+</span></span></code></pre></div><p>Have you ever thought about this trade-off? Which style do you prefer?</p>
 
       </div>
 
