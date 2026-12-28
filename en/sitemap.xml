@@ -1629,225 +1629,965 @@
   </url><url>
     <loc>https://yegorov.github.io/tags/default/</loc>
     <lastmod>2026-07-30T08:33:54+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/default/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/default/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/dig/</loc>
     <lastmod>2026-07-30T08:33:54+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/dig/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/dig/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/fallback/</loc>
     <lastmod>2026-07-30T08:33:54+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/fallback/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/fallback/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/fallback-value-for-hash-in-ruby/</loc>
     <lastmod>2026-07-30T08:33:54+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/fallback-value-for-hash-in-ruby/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/fallback-value-for-hash-in-ruby/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/fetch/</loc>
     <lastmod>2026-07-30T08:33:54+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/fetch/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/fetch/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/config/</loc>
     <lastmod>2026-07-23T09:05:23+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/config/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/config/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/configuration-block-in-ruby/</loc>
     <lastmod>2026-07-23T09:05:23+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/configuration-block-in-ruby/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/configuration-block-in-ruby/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/gem/</loc>
     <lastmod>2026-07-23T09:05:23+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/gem/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/gem/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/initialization/</loc>
     <lastmod>2026-07-23T09:05:23+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/initialization/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/initialization/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/library/</loc>
     <lastmod>2026-07-23T09:05:23+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/library/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/library/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/setting/</loc>
     <lastmod>2026-07-23T09:05:23+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/setting/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/setting/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/lazy-initialization-in-ruby/</loc>
     <lastmod>2026-07-16T08:18:52+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/lazy-initialization-in-ruby/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/lazy-initialization-in-ruby/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/lazyinitialization/</loc>
     <lastmod>2026-07-16T08:18:52+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/lazyinitialization/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/lazyinitialization/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/memoization/</loc>
     <lastmod>2026-07-16T08:18:52+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/memoization/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/memoization/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/optimization/</loc>
     <lastmod>2026-07-16T08:18:52+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/optimization/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/optimization/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/performance/</loc>
     <lastmod>2026-07-16T08:18:52+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/performance/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/performance/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/bignum/</loc>
     <lastmod>2026-07-10T09:19:32+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/bignum/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/bignum/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/currency/</loc>
     <lastmod>2026-07-10T09:19:32+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/currency/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/currency/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/decimal/</loc>
     <lastmod>2026-07-10T09:19:32+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/decimal/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/decimal/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/decimal-type-in-golang/</loc>
     <lastmod>2026-07-10T09:19:32+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/decimal-type-in-golang/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/decimal-type-in-golang/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/fintech/</loc>
     <lastmod>2026-07-10T09:19:32+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/fintech/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/fintech/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/float/</loc>
     <lastmod>2026-07-10T09:19:32+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/float/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/float/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/go/</loc>
     <lastmod>2026-07-10T09:19:32+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/go/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/go/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/money/</loc>
     <lastmod>2026-07-10T09:19:32+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/money/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/money/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/block/</loc>
     <lastmod>2026-07-08T08:28:51+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/block/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/block/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/break/</loc>
     <lastmod>2026-07-08T08:28:51+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/break/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/break/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/catch/</loc>
     <lastmod>2026-07-08T08:28:51+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/catch/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/catch/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/exit/</loc>
     <lastmod>2026-07-08T08:28:51+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/exit/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/exit/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/exiting-block-in-ruby/</loc>
     <lastmod>2026-07-08T08:28:51+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/exiting-block-in-ruby/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/exiting-block-in-ruby/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/next/</loc>
     <lastmod>2026-07-08T08:28:51+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/next/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/next/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/return/</loc>
     <lastmod>2026-07-08T08:28:51+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/return/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/return/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/throw/</loc>
     <lastmod>2026-07-08T08:28:51+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/throw/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/throw/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/arguments/</loc>
     <lastmod>2026-07-01T08:33:20+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/arguments/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/arguments/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/method/</loc>
     <lastmod>2026-07-01T08:33:20+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/method/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/method/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/modifying-argument-in-a-ruby-method/</loc>
     <lastmod>2026-07-01T08:33:20+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/modifying-argument-in-a-ruby-method/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/modifying-argument-in-a-ruby-method/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/passbysharing/</loc>
     <lastmod>2026-07-01T08:33:20+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/passbysharing/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/passbysharing/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/reassign/</loc>
     <lastmod>2026-07-01T08:33:20+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/reassign/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/reassign/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/reference/</loc>
     <lastmod>2026-07-01T08:33:20+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/reference/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/reference/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/stringio/</loc>
     <lastmod>2026-07-01T08:33:20+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/stringio/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/stringio/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/linux/</loc>
     <lastmod>2026-06-25T08:17:14+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/linux/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/linux/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/macos/</loc>
     <lastmod>2026-06-25T08:17:14+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/macos/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/macos/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/os/</loc>
     <lastmod>2026-06-25T08:17:14+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/os/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/os/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/os-detection-in-ruby/</loc>
     <lastmod>2026-06-25T08:17:14+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/os-detection-in-ruby/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/os-detection-in-ruby/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/platform/</loc>
     <lastmod>2026-06-25T08:17:14+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/platform/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/platform/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/rbconfig/</loc>
     <lastmod>2026-06-25T08:17:14+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/rbconfig/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/rbconfig/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/script/</loc>
     <lastmod>2026-06-25T08:17:14+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/script/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/script/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/uname/</loc>
     <lastmod>2026-06-25T08:17:14+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/uname/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/uname/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/unix/</loc>
     <lastmod>2026-06-25T08:17:14+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/unix/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/unix/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/windows/</loc>
     <lastmod>2026-06-25T08:17:14+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/windows/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/windows/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/activesupport/</loc>
     <lastmod>2026-06-16T08:06:24+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/activesupport/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/activesupport/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/date/</loc>
     <lastmod>2026-06-16T08:06:24+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/date/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/date/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/duration/</loc>
     <lastmod>2026-06-16T08:06:24+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/duration/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/duration/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/rails/</loc>
     <lastmod>2026-06-16T08:06:24+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/rails/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/rails/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/time/</loc>
     <lastmod>2026-06-16T08:06:24+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/time/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/time/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/time-arithmetic-with-date-and-time-in-ruby/</loc>
     <lastmod>2026-06-16T08:06:24+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/time-arithmetic-with-date-and-time-in-ruby/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/time-arithmetic-with-date-and-time-in-ruby/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/cleanupactions/</loc>
     <lastmod>2026-06-10T09:43:23+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/cleanupactions/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/cleanupactions/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/ensure/</loc>
     <lastmod>2026-06-10T09:43:23+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/ensure/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/ensure/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/tips/</loc>
     <lastmod>2026-06-10T09:43:23+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/tips/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/tips/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/use-ensure-for-cleanup-actions-in-your-ruby-methods/</loc>
     <lastmod>2026-06-10T09:43:23+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/use-ensure-for-cleanup-actions-in-your-ruby-methods/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/use-ensure-for-cleanup-actions-in-your-ruby-methods/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/gox/</loc>
     <lastmod>2026-06-05T12:38:30+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/gox/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/gox/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/new/</loc>
     <lastmod>2026-06-05T12:38:30+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/new/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/new/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/nil/</loc>
     <lastmod>2026-06-05T12:38:30+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/nil/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/nil/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/null/</loc>
     <lastmod>2026-06-05T12:38:30+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/null/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/null/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/optional-string-in-go-1-26-and-above/</loc>
     <lastmod>2026-06-05T12:38:30+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/optional-string-in-go-1-26-and-above/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/optional-string-in-go-1-26-and-above/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/nulltype/</loc>
     <lastmod>2026-06-04T08:26:19+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/nulltype/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/nulltype/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/optional/</loc>
     <lastmod>2026-06-04T08:26:19+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/optional/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/optional/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/optional-string-in-go/</loc>
     <lastmod>2026-06-04T08:26:19+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/optional-string-in-go/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/optional-string-in-go/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/applicationjob/</loc>
     <lastmod>2026-06-02T06:58:50+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/applicationjob/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/applicationjob/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/background/</loc>
     <lastmod>2026-06-02T06:58:50+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/background/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/background/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/check/</loc>
     <lastmod>2026-06-02T06:58:50+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/check/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/check/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/notes/checking-background-tasks/</loc>
     <lastmod>2026-06-02T06:58:50+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/notes/checking-background-tasks/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/notes/checking-background-tasks/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/cron/</loc>
     <lastmod>2026-06-02T06:58:50+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/cron/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/cron/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/job/</loc>
     <lastmod>2026-06-02T06:58:50+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/job/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/job/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/whenever/</loc>
     <lastmod>2026-06-02T06:58:50+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/tags/whenever/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/tags/whenever/"
+                />
   </url><url>
     <loc>https://yegorov.github.io/tags/cookie/</loc>
     <lastmod>2026-05-26T08:31:18+00:00</lastmod>

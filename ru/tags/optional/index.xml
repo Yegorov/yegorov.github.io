@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Optional on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/optional/</link>
+    <description>Recent content in Optional on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Mon, 28 Dec 2026 16:41:25 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/optional/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Необязательные строки в Go</title>
+      <link>https://yegorov.github.io/ru/notes/optional-string-in-go/</link>
+      <pubDate>Thu, 04 Jun 2026 08:26:19 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/optional-string-in-go/</guid>
+      <description>&lt;p&gt;Каждый раз, когда я возвращаюсь к программированию на языке Golang, я сталкиваюсь с тем, что в этом языке нет стандартного решения для получения адреса строкового литерала. Особенно это необходимо при инициализации указателя на строку в структуре, например, когда она содержит необязательное строковое поле.&#xA;Но не я один столкнулся с такой проблемой. Этот вопрос, в котором предлагали добавить в стандартную библиотеку метод получения адреса литерала, обсуждался на &lt;a href=&#34;https://github.com/golang/go/issues/38298&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub&lt;/a&gt; еще в 2020 году.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

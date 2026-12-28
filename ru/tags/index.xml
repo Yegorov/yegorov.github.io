@@ -6,7 +6,7 @@
     <description>Recent content in Tags on Артем Егоров</description>
     <generator>Hugo</generator>
     <language>ru</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:29:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:41:25 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/ru/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Docs</title>
@@ -706,6 +706,440 @@
       <link>https://yegorov.github.io/ru/tags/value/</link>
       <pubDate>Thu, 06 Aug 2026 09:21:34 +0000</pubDate>
       <guid>https://yegorov.github.io/ru/tags/value/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Default</title>
+      <link>https://yegorov.github.io/ru/tags/default/</link>
+      <pubDate>Thu, 30 Jul 2026 08:33:54 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/default/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Dig</title>
+      <link>https://yegorov.github.io/ru/tags/dig/</link>
+      <pubDate>Thu, 30 Jul 2026 08:33:54 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/dig/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Fallback</title>
+      <link>https://yegorov.github.io/ru/tags/fallback/</link>
+      <pubDate>Thu, 30 Jul 2026 08:33:54 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/fallback/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Fetch</title>
+      <link>https://yegorov.github.io/ru/tags/fetch/</link>
+      <pubDate>Thu, 30 Jul 2026 08:33:54 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/fetch/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Config</title>
+      <link>https://yegorov.github.io/ru/tags/config/</link>
+      <pubDate>Thu, 23 Jul 2026 09:05:23 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/config/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gem</title>
+      <link>https://yegorov.github.io/ru/tags/gem/</link>
+      <pubDate>Thu, 23 Jul 2026 09:05:23 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/gem/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Initialization</title>
+      <link>https://yegorov.github.io/ru/tags/initialization/</link>
+      <pubDate>Thu, 23 Jul 2026 09:05:23 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/initialization/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Library</title>
+      <link>https://yegorov.github.io/ru/tags/library/</link>
+      <pubDate>Thu, 23 Jul 2026 09:05:23 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/library/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Setting</title>
+      <link>https://yegorov.github.io/ru/tags/setting/</link>
+      <pubDate>Thu, 23 Jul 2026 09:05:23 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/setting/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>LazyInitialization</title>
+      <link>https://yegorov.github.io/ru/tags/lazyinitialization/</link>
+      <pubDate>Thu, 16 Jul 2026 08:18:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/lazyinitialization/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Memoization</title>
+      <link>https://yegorov.github.io/ru/tags/memoization/</link>
+      <pubDate>Thu, 16 Jul 2026 08:18:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/memoization/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Optimization</title>
+      <link>https://yegorov.github.io/ru/tags/optimization/</link>
+      <pubDate>Thu, 16 Jul 2026 08:18:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/optimization/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Performance</title>
+      <link>https://yegorov.github.io/ru/tags/performance/</link>
+      <pubDate>Thu, 16 Jul 2026 08:18:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/performance/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Bignum</title>
+      <link>https://yegorov.github.io/ru/tags/bignum/</link>
+      <pubDate>Fri, 10 Jul 2026 09:19:32 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/bignum/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Currency</title>
+      <link>https://yegorov.github.io/ru/tags/currency/</link>
+      <pubDate>Fri, 10 Jul 2026 09:19:32 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/currency/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Decimal</title>
+      <link>https://yegorov.github.io/ru/tags/decimal/</link>
+      <pubDate>Fri, 10 Jul 2026 09:19:32 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/decimal/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Fintech</title>
+      <link>https://yegorov.github.io/ru/tags/fintech/</link>
+      <pubDate>Fri, 10 Jul 2026 09:19:32 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/fintech/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Float</title>
+      <link>https://yegorov.github.io/ru/tags/float/</link>
+      <pubDate>Fri, 10 Jul 2026 09:19:32 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/float/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Go</title>
+      <link>https://yegorov.github.io/ru/tags/go/</link>
+      <pubDate>Fri, 10 Jul 2026 09:19:32 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/go/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Money</title>
+      <link>https://yegorov.github.io/ru/tags/money/</link>
+      <pubDate>Fri, 10 Jul 2026 09:19:32 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/money/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Block</title>
+      <link>https://yegorov.github.io/ru/tags/block/</link>
+      <pubDate>Wed, 08 Jul 2026 08:28:51 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/block/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Break</title>
+      <link>https://yegorov.github.io/ru/tags/break/</link>
+      <pubDate>Wed, 08 Jul 2026 08:28:51 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/break/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Catch</title>
+      <link>https://yegorov.github.io/ru/tags/catch/</link>
+      <pubDate>Wed, 08 Jul 2026 08:28:51 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/catch/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Exit</title>
+      <link>https://yegorov.github.io/ru/tags/exit/</link>
+      <pubDate>Wed, 08 Jul 2026 08:28:51 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/exit/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Next</title>
+      <link>https://yegorov.github.io/ru/tags/next/</link>
+      <pubDate>Wed, 08 Jul 2026 08:28:51 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/next/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Return</title>
+      <link>https://yegorov.github.io/ru/tags/return/</link>
+      <pubDate>Wed, 08 Jul 2026 08:28:51 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/return/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Throw</title>
+      <link>https://yegorov.github.io/ru/tags/throw/</link>
+      <pubDate>Wed, 08 Jul 2026 08:28:51 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/throw/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Arguments</title>
+      <link>https://yegorov.github.io/ru/tags/arguments/</link>
+      <pubDate>Wed, 01 Jul 2026 08:33:20 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/arguments/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Method</title>
+      <link>https://yegorov.github.io/ru/tags/method/</link>
+      <pubDate>Wed, 01 Jul 2026 08:33:20 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/method/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PassBySharing</title>
+      <link>https://yegorov.github.io/ru/tags/passbysharing/</link>
+      <pubDate>Wed, 01 Jul 2026 08:33:20 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/passbysharing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Reassign</title>
+      <link>https://yegorov.github.io/ru/tags/reassign/</link>
+      <pubDate>Wed, 01 Jul 2026 08:33:20 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/reassign/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Reference</title>
+      <link>https://yegorov.github.io/ru/tags/reference/</link>
+      <pubDate>Wed, 01 Jul 2026 08:33:20 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/reference/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>StringIO</title>
+      <link>https://yegorov.github.io/ru/tags/stringio/</link>
+      <pubDate>Wed, 01 Jul 2026 08:33:20 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/stringio/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Linux</title>
+      <link>https://yegorov.github.io/ru/tags/linux/</link>
+      <pubDate>Thu, 25 Jun 2026 08:17:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/linux/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MacOS</title>
+      <link>https://yegorov.github.io/ru/tags/macos/</link>
+      <pubDate>Thu, 25 Jun 2026 08:17:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/macos/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>OS</title>
+      <link>https://yegorov.github.io/ru/tags/os/</link>
+      <pubDate>Thu, 25 Jun 2026 08:17:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/os/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Platform</title>
+      <link>https://yegorov.github.io/ru/tags/platform/</link>
+      <pubDate>Thu, 25 Jun 2026 08:17:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/platform/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rbconfig</title>
+      <link>https://yegorov.github.io/ru/tags/rbconfig/</link>
+      <pubDate>Thu, 25 Jun 2026 08:17:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/rbconfig/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Script</title>
+      <link>https://yegorov.github.io/ru/tags/script/</link>
+      <pubDate>Thu, 25 Jun 2026 08:17:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/script/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Uname</title>
+      <link>https://yegorov.github.io/ru/tags/uname/</link>
+      <pubDate>Thu, 25 Jun 2026 08:17:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/uname/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Unix</title>
+      <link>https://yegorov.github.io/ru/tags/unix/</link>
+      <pubDate>Thu, 25 Jun 2026 08:17:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/unix/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Windows</title>
+      <link>https://yegorov.github.io/ru/tags/windows/</link>
+      <pubDate>Thu, 25 Jun 2026 08:17:14 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/windows/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ActiveSupport</title>
+      <link>https://yegorov.github.io/ru/tags/activesupport/</link>
+      <pubDate>Tue, 16 Jun 2026 08:06:24 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/activesupport/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Date</title>
+      <link>https://yegorov.github.io/ru/tags/date/</link>
+      <pubDate>Tue, 16 Jun 2026 08:06:24 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/date/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Duration</title>
+      <link>https://yegorov.github.io/ru/tags/duration/</link>
+      <pubDate>Tue, 16 Jun 2026 08:06:24 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/duration/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rails</title>
+      <link>https://yegorov.github.io/ru/tags/rails/</link>
+      <pubDate>Tue, 16 Jun 2026 08:06:24 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/rails/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Time</title>
+      <link>https://yegorov.github.io/ru/tags/time/</link>
+      <pubDate>Tue, 16 Jun 2026 08:06:24 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/time/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CleanupActions</title>
+      <link>https://yegorov.github.io/ru/tags/cleanupactions/</link>
+      <pubDate>Wed, 10 Jun 2026 09:43:23 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/cleanupactions/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ensure</title>
+      <link>https://yegorov.github.io/ru/tags/ensure/</link>
+      <pubDate>Wed, 10 Jun 2026 09:43:23 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/ensure/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tips</title>
+      <link>https://yegorov.github.io/ru/tags/tips/</link>
+      <pubDate>Wed, 10 Jun 2026 09:43:23 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/tips/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gox</title>
+      <link>https://yegorov.github.io/ru/tags/gox/</link>
+      <pubDate>Fri, 05 Jun 2026 12:38:30 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/gox/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>New</title>
+      <link>https://yegorov.github.io/ru/tags/new/</link>
+      <pubDate>Fri, 05 Jun 2026 12:38:30 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/new/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Nil</title>
+      <link>https://yegorov.github.io/ru/tags/nil/</link>
+      <pubDate>Fri, 05 Jun 2026 12:38:30 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/nil/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Null</title>
+      <link>https://yegorov.github.io/ru/tags/null/</link>
+      <pubDate>Fri, 05 Jun 2026 12:38:30 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/null/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>NullType</title>
+      <link>https://yegorov.github.io/ru/tags/nulltype/</link>
+      <pubDate>Thu, 04 Jun 2026 08:26:19 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/nulltype/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Optional</title>
+      <link>https://yegorov.github.io/ru/tags/optional/</link>
+      <pubDate>Thu, 04 Jun 2026 08:26:19 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/optional/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ApplicationJob</title>
+      <link>https://yegorov.github.io/ru/tags/applicationjob/</link>
+      <pubDate>Tue, 02 Jun 2026 06:58:50 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/applicationjob/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Background</title>
+      <link>https://yegorov.github.io/ru/tags/background/</link>
+      <pubDate>Tue, 02 Jun 2026 06:58:50 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/background/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Check</title>
+      <link>https://yegorov.github.io/ru/tags/check/</link>
+      <pubDate>Tue, 02 Jun 2026 06:58:50 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/check/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cron</title>
+      <link>https://yegorov.github.io/ru/tags/cron/</link>
+      <pubDate>Tue, 02 Jun 2026 06:58:50 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/cron/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Job</title>
+      <link>https://yegorov.github.io/ru/tags/job/</link>
+      <pubDate>Tue, 02 Jun 2026 06:58:50 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/job/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Whenever</title>
+      <link>https://yegorov.github.io/ru/tags/whenever/</link>
+      <pubDate>Tue, 02 Jun 2026 06:58:50 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/tags/whenever/</guid>
       <description></description>
     </item>
   </channel>

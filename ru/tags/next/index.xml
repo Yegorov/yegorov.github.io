@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Next on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/next/</link>
+    <description>Recent content in Next on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Mon, 28 Dec 2026 16:41:25 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/next/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Выход из блока в Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/exiting-block-in-ruby/</link>
+      <pubDate>Wed, 08 Jul 2026 08:28:51 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/exiting-block-in-ruby/</guid>
+      <description>&lt;p&gt;Когда вы используете блоки в своем коде на Ruby, одной из немаловажных задач является корректный выход из них по какому-либо условию.&#xA;Для этого обычно используют ключевые слова &lt;code&gt;next&lt;/code&gt;, &lt;code&gt;break&lt;/code&gt;, &lt;code&gt;return&lt;/code&gt; и конструкцию &lt;code&gt;catch/throw&lt;/code&gt;.&#xA;В большинстве случаев для выхода из текущей итерации блока или самого блока вам нужно использовать &lt;code&gt;break&lt;/code&gt;, а для вложенных блоков - &lt;code&gt;catch/throw&lt;/code&gt;. Эти варианты сразу же прервут выполнение и передадут управление коду, следующему за вызывающим методом или блоком &lt;code&gt;catch&lt;/code&gt;.&#xA;При использовании ключевого слова &lt;code&gt;next&lt;/code&gt; вы перейдете к следующей итерации блока. Но если итераций больше нет, то выполнится код, следующий за &lt;code&gt;yield&lt;/code&gt; или &lt;code&gt;block.call&lt;/code&gt; в методе, которому вы передали блок.&#xA;А при использовании &lt;code&gt;return&lt;/code&gt; вы, соответственно, выйдете полностью из метода, в котором этот блок объявлен.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

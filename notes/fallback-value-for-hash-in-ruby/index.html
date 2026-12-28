@@ -187,8 +187,6 @@
           
           
             
-          
-            
               
                 <li class="navigation-item menu-separator">
                   <span>|</span>
@@ -196,7 +194,7 @@
                 
               
               <li class="navigation-item">
-                <a href="/ru/">Russian</a>
+                <a href="/ru/notes/fallback-value-for-hash-in-ruby/">Russian</a>
               </li>
             
           
@@ -326,6 +324,13 @@ Over my years of working with Ruby, I’ve landed on this approach:</p>
 </span></span><span class="line"><span class="cl">  <span class="p">{},</span>
 </span></span><span class="line"><span class="cl">  <span class="kp">nil</span>
 </span></span><span class="line"><span class="cl"><span class="o">].</span><span class="n">sample</span>
+</span></span><span class="line"><span class="cl"><span class="n">h</span><span class="o">&amp;.</span><span class="n">fetch</span><span class="p">(</span><span class="s1">&#39;otherkey&#39;</span><span class="p">,</span> <span class="kp">nil</span><span class="p">)</span> <span class="o">||</span> <span class="s1">&#39;None&#39;</span>
+</span></span></code></pre></div><p>Have you encountered this in your work? Is there a more elegant solution that I might have missed?</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-ruby" data-lang="ruby"><span class="line"><span class="cl"><span class="n">h</span> <span class="o">=</span> <span class="o">[</span>
+</span></span><span class="line"><span class="cl">  <span class="p">{</span> <span class="s1">&#39;key&#39;</span> <span class="o">=&gt;</span> <span class="s1">&#39;value&#39;</span> <span class="p">},</span>
+</span></span><span class="line"><span class="cl">  <span class="p">{},</span>
+</span></span><span class="line"><span class="cl">  <span class="kp">nil</span>
+</span></span><span class="line"><span class="cl"><span class="o">].</span><span class="n">sample</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1"># Rubocop complains about this when enabled Style/SingleArgumentDig</span>
 </span></span><span class="line"><span class="cl"><span class="n">h</span><span class="o">&amp;.</span><span class="n">dig</span><span class="p">(</span><span class="s1">&#39;otherkey&#39;</span><span class="p">)</span> <span class="o">||</span> <span class="s1">&#39;None&#39;</span>
@@ -345,8 +350,7 @@ Over my years of working with Ruby, I’ve landed on this approach:</p>
 </span></span><span class="line"><span class="cl"><span class="c1"># Unfortunately, we can&#39;t use it this way</span>
 </span></span><span class="line"><span class="cl"><span class="c1"># because if the key is missing, an error will occur.</span>
 </span></span><span class="line"><span class="cl"><span class="n">h</span><span class="o">&amp;.</span><span class="n">fetch</span><span class="p">(</span><span class="s1">&#39;otherkey&#39;</span><span class="p">)</span> <span class="o">||</span> <span class="s1">&#39;None&#39;</span>
-</span></span></code></pre></div><p>Have you encountered this in your work? Is there a more elegant solution that I might have missed?</p>
-<p>P.S.</p>
+</span></span></code></pre></div><p>P.S.</p>
 <p>I also recommend reading <a href="https://thoughtbot.com/blog/using-hashes-to-bring-back-the-dinosaurs"  class="external-link" target="_blank" rel="noopener">this article</a>.</p>
 
       </div>

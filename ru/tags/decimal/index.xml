@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Decimal on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/decimal/</link>
+    <description>Recent content in Decimal on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Mon, 28 Dec 2026 16:41:25 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/decimal/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Тип decimal в Golang</title>
+      <link>https://yegorov.github.io/ru/notes/decimal-type-in-golang/</link>
+      <pubDate>Fri, 10 Jul 2026 09:19:32 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/decimal-type-in-golang/</guid>
+      <description>&lt;p&gt;Ни для кого не секрет, что для работы с финансами не стоит использовать тип float, так как важно не потерять итоговую точность суммы при операциях с деньгами.&#xA;Но что меня удивляет больше всего в Golang, так это то, что в языке, который в основном используется в финтехе, нет &lt;a href=&#34;https://github.com/golang/go/issues/12127&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;типа Decimal&lt;/a&gt;. И чтобы это компенсировать, вам приходится отдавать предпочтение сторонним решениям. А именно, как я понимаю, одним из самых популярных пакетов является &lt;a href=&#34;https://github.com/shopspring/decimal&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;decimal&lt;/code&gt;&lt;/a&gt;.&#xA;Я, конечно же, в курсе о существовании &lt;code&gt;math/big&lt;/code&gt; и в каких-нибудь своих простых проектах, возможно, бы использовал &lt;a href=&#34;https://pkg.go.dev/math/big#Int&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;big.Int&lt;/code&gt;&lt;/a&gt;, хоть это и неудобно. Но для серьезных вещей, согласитесь, вы бы отдали предпочтение десятичным числам большой точности, которые реализованы во внутреннем пакете, а не в стороннем.&#xA;И эти отговорки мейнтейнеров насчет добавления этого функционала в стандартную библиотеку Go выглядят очень странно на фоне того, что тип decimal поддерживается из коробки даже в таких языках, как &lt;a href=&#34;https://docs.python.org/3/library/decimal.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Python&lt;/a&gt;, &lt;a href=&#34;https://github.com/ruby/bigdecimal&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Ruby&lt;/a&gt;, &lt;a href=&#34;https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/math/BigDecimal.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Java&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

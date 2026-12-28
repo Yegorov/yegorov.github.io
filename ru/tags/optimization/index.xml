@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Optimization on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/optimization/</link>
+    <description>Recent content in Optimization on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Mon, 28 Dec 2026 16:41:25 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/optimization/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ленивая инициализация в Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/lazy-initialization-in-ruby/</link>
+      <pubDate>Thu, 16 Jul 2026 08:18:52 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/lazy-initialization-in-ruby/</guid>
+      <description>&lt;p&gt;Если вы давно работаете с Ruby, то наверняка встречали в своих проектах ленивую инициализацию переменных (это одна из моих любимых техник в Ruby).&#xA;В большинстве случаев это однострочный вызов с оператором &lt;code&gt;||=&lt;/code&gt;, например: &lt;code&gt;@value ||= some_method&lt;/code&gt;.&#xA;Но если для получения значения вам нужно выполнить последовательность строк кода всего один раз и вернуть результат, то этот процесс можно обернуть в конструкцию begin&amp;hellip;end.&#xA;Также не стоит забывать: если возвращаемое значение может быть nil или false, то обычный оператор &lt;code&gt;||=&lt;/code&gt; будет срабатывать при каждом вызове. В таких случаях нужно использовать проверку через &lt;code&gt;defined?&lt;/code&gt;.&#xA;И конечно, для этих целей всегда можно взять один из популярных гемов: &lt;a href=&#34;https://github.com/matthewrudy/memoist&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;memoist&lt;/code&gt;&lt;/a&gt;, &lt;a href=&#34;https://github.com/dkubb/memoizable&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;memoizable&lt;/code&gt;&lt;/a&gt; или &lt;a href=&#34;https://github.com/panorama-ed/memo_wise&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;memo_wise&lt;/code&gt;&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
