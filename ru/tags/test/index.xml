@@ -16,7 +16,7 @@
       <description>&lt;p&gt;Если вы работаете с Ruby и разрабатываете простой консольный скрипт, то, скорее всего, для вывода информации в консоль вы использовали методы &lt;code&gt;puts&lt;/code&gt; или &lt;code&gt;print&lt;/code&gt;. Эти глобальные методы без лишних манипуляций напрямую выводят данные в стандартный поток вывода.&lt;/p&gt;&#xA;&lt;p&gt;Конечно, если вы работаете над большим CLI-приложением, то вам необходимо делать запись не напрямую в stdout, а в переданный через аргументы метода IO-объект, который в соответствии с конфигурацией будет либо потоком stdout, либо файлом.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Использование Minitest однострочного утверждения сопоставления по шаблону в Ruby</title>
+      <title>Использование однострочного утверждения сопоставления по шаблону в Ruby Minitest</title>
       <link>https://yegorov.github.io/ru/notes/use-minitest-one-line-pattern-matching-assert-in-ruby/</link>
       <pubDate>Thu, 27 Aug 2026 08:50:00 +0000</pubDate>
       <guid>https://yegorov.github.io/ru/notes/use-minitest-one-line-pattern-matching-assert-in-ruby/</guid>

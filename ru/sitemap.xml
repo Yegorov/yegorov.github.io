@@ -223,6 +223,19 @@
                 href="https://yegorov.github.io/ru/tags/web/"
                 />
   </url><url>
+    <loc>https://yegorov.github.io/ru/hire/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/hire/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/hire/"
+                />
+  </url><url>
     <loc>https://yegorov.github.io/ru/tags/ansible/</loc>
     <lastmod>2026-12-24T09:17:26+00:00</lastmod>
     <xhtml:link
@@ -1368,7 +1381,7 @@
                 />
   </url><url>
     <loc>https://yegorov.github.io/ru/tags/assertpattern/</loc>
-    <lastmod>2026-12-27T15:29:25+00:00</lastmod>
+    <lastmod>2026-12-28T15:29:25+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -1381,7 +1394,7 @@
                 />
   </url><url>
     <loc>https://yegorov.github.io/ru/tags/minitest/</loc>
-    <lastmod>2026-12-27T15:29:25+00:00</lastmod>
+    <lastmod>2026-12-28T15:29:25+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -1394,7 +1407,7 @@
                 />
   </url><url>
     <loc>https://yegorov.github.io/ru/tags/patternmatching/</loc>
-    <lastmod>2026-12-27T15:29:25+00:00</lastmod>
+    <lastmod>2026-12-28T15:29:25+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -1407,7 +1420,7 @@
                 />
   </url><url>
     <loc>https://yegorov.github.io/ru/notes/use-minitest-one-line-pattern-matching-assert-in-ruby/</loc>
-    <lastmod>2026-12-27T15:29:25+00:00</lastmod>
+    <lastmod>2026-12-28T15:29:25+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -4368,6 +4381,19 @@
                 rel="alternate"
                 hreflang="ru"
                 href="https://yegorov.github.io/ru/notes/check-internet-availability/"
+                />
+  </url><url>
+    <loc>https://yegorov.github.io/ru/about/</loc>
+    <lastmod>2026-05-21T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/about/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/about/"
                 />
   </url><url>
     <loc>https://yegorov.github.io/ru/categories/</loc>

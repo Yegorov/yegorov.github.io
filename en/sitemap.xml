@@ -223,6 +223,19 @@
                 href="https://yegorov.github.io/tags/web/"
                 />
   </url><url>
+    <loc>https://yegorov.github.io/hire/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/hire/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/hire/"
+                />
+  </url><url>
     <loc>https://yegorov.github.io/tags/ansible/</loc>
     <lastmod>2026-12-14T09:46:38+00:00</lastmod>
     <xhtml:link
@@ -2680,6 +2693,12 @@
                 href="https://yegorov.github.io/tags/keywordarguments/"
                 />
   </url><url>
+    <loc>https://yegorov.github.io/cv/</loc>
+    <lastmod>2026-05-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://yegorov.github.io/oss/</loc>
+    <lastmod>2026-08-03T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://yegorov.github.io/notes/ruby-default-arguments/</loc>
     <lastmod>2026-05-18T09:01:06+00:00</lastmod>
     <xhtml:link
@@ -4368,6 +4387,19 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://yegorov.github.io/notes/check-internet-availability/"
+                />
+  </url><url>
+    <loc>https://yegorov.github.io/about/</loc>
+    <lastmod>2026-05-21T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://yegorov.github.io/ru/about/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://yegorov.github.io/about/"
                 />
   </url><url>
     <loc>https://yegorov.github.io/categories/</loc>

@@ -135,7 +135,7 @@
       <description>&lt;p&gt;Одна из самых крутых особенностей Ruby заключается в том, что вы можете реализовать композицию несколькими способами. Например, помимо классической реализации, в которой вы выстраиваете цепочку вложенных объектов, в Ruby также можно реализовать композицию на основе модулей (примесей).&lt;/p&gt;&#xA;&lt;p&gt;Я понимаю, что для многих разработчиков этот способ не является приемлемым, но тот факт, что именно эта концепция лежит в основе архитектуры плагинов таких гемов, как &lt;a href=&#34;https://github.com/jeremyevans/roda/blob/master/lib/roda/plugins.rb&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;Roda&lt;/code&gt;&lt;/a&gt; и &lt;a href=&#34;https://github.com/shrinerb/shrine/blob/master/lib/shrine/plugins.rb&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;Shrine&lt;/code&gt;&lt;/a&gt;, заставляет меня задуматься и посмотреть на это иначе.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Использование Minitest однострочного утверждения сопоставления по шаблону в Ruby</title>
+      <title>Использование однострочного утверждения сопоставления по шаблону в Ruby Minitest</title>
       <link>https://yegorov.github.io/ru/notes/use-minitest-one-line-pattern-matching-assert-in-ruby/</link>
       <pubDate>Thu, 27 Aug 2026 08:50:00 +0000</pubDate>
       <guid>https://yegorov.github.io/ru/notes/use-minitest-one-line-pattern-matching-assert-in-ruby/</guid>
