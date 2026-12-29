@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Repository on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/repository/</link>
+    <description>Recent content in Repository on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 12:08:55 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/repository/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Git</title>
+      <link>https://yegorov.github.io/ru/notes/git/</link>
+      <pubDate>Mon, 30 Mar 2026 14:54:56 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/git/</guid>
+      <description>&lt;p&gt;Первое, что я делаю приступая к новому проекту, - это инициализирую Git и создаю репозиторий на GitHub, GitLab или Codeberg.&#xA;Независимо от масштаба проекта - даже если это всего пара файлов с кодом для эксперимента, над которыми работаете только вы, - я рекомендую использовать систему контроля версий.&#xA;Git позволяет добавлять новые строки и удалять старые, не опасаясь потерять что-то важное. Вы всегда можете просмотреть историю изменений и вернуться к предыдущей версии.&#xA;Если вы еще не пользовались Git, есть отличное &lt;a href=&#34;https://github.com/git-guides/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;руководство&lt;/a&gt;, которое познакомит вас с основными командами и принципами работы. Каждый мой проект начинается с ввода этих команд в консоли:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

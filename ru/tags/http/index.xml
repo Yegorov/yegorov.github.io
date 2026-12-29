@@ -6,7 +6,7 @@
     <description>Recent content in HTTP on Артем Егоров</description>
     <generator>Hugo</generator>
     <language>ru</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:29:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:17:46 +0000</lastBuildDate>
     <atom:link href="https://yegorov.github.io/ru/tags/http/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Rack - интерфейс веб-сервера в Ruby</title>
@@ -21,6 +21,20 @@
       <pubDate>Thu, 17 Sep 2026 06:30:57 +0000</pubDate>
       <guid>https://yegorov.github.io/ru/notes/sending-http-request-via-tcp-socket-in-ruby/</guid>
       <description>&lt;p&gt;Больше всего мне доставляет удовольствие в программировании на Ruby то, что вы можете лаконично и просто управлять сложными низкоуровневыми вещами, такими как TCP-сокеты. Чтобы лучше разобраться в протоколе HTTP, я советую попробовать вам самим выполнить простой GET-запрос, не используя при этом никакой HTTP-клиент (даже Net::HTTP), а только с помощью класса TCPSocket и модуля IO. Если в двух словах, то вам нужно корректно составить заголовок запроса и выполнить чтение из сокета в буфер до маркера EOF.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>cURL</title>
+      <link>https://yegorov.github.io/ru/notes/curl/</link>
+      <pubDate>Mon, 16 Mar 2026 13:19:24 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/curl/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://curl.se/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;cURL&lt;/a&gt; - один из моих любимых инструментов для работы с REST API. Он используется практически во всех моих скриптах.&#xA;С его помощью можно тестировать HTTP-обработчики и даже составлять примеры запросов и ответов для документации к сервису. Конечно, существуют и другие инструменты - например, &lt;a href=&#34;https://httpie.org/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;HTTPie&lt;/a&gt;, &lt;a href=&#34;https://github.com/ducaale/xh&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;xh&lt;/a&gt; и прочие.&#xA;Однако популярность cURL объясняется тем, что в большинстве случаев он уже установлен в вашей среде.&#xA;Поэтому, если у кого-то возникают проблемы с запросом к сервису, за который я отвечаю, я всегда прошу прислать мне сам cURL-запрос и результат его выполнения - вот так:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Webmock для тестирования внешних HTTP API-вызовов</title>
+      <link>https://yegorov.github.io/ru/notes/webmock-test-external-http-api-calls/</link>
+      <pubDate>Wed, 07 Jan 2026 11:16:20 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/webmock-test-external-http-api-calls/</guid>
+      <description>&lt;p&gt;Одна из моих любимых библиотек при тестировании внешнего APIs in Ruby это &lt;a href=&#34;https://github.com/bblimke/webmock&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;Webmock&lt;/code&gt;&lt;/a&gt;.&#xA;Для использования вам нужно просто указать для какого URL что вы хотите получить.&#xA;Конечно вы также можете стабить ответ от HTTP клиента в тестах (как это принято в других языках) или даже поднять свой HTTP мок-сервер,&#xA;но на мой взгляд для простых вещей это кажется слишком неоправданным.&lt;/p&gt;&#xA;&lt;p&gt;А как вы у себя тестируете запросы к внешним ресурсом?&#xA;Поделитесь своими лучшими практиками тестирования HTTP-запросов.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

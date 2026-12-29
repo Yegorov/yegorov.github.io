@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Version on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/version/</link>
+    <description>Recent content in Version on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 12:08:55 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/version/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Актуальная версия Ruby и Rails</title>
+      <link>https://yegorov.github.io/ru/notes/actual-version-of-ruby/</link>
+      <pubDate>Fri, 06 Mar 2026 08:03:02 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/actual-version-of-ruby/</guid>
+      <description>&lt;p&gt;Если вы долго не работали над Ruby или Rails проектами, то вы можете забыть какая сейчас актуальная версия языка и фреймворка.&#xA;Чтобы быть в курсе актуальных версий и крайних сроков поддержки, я рекомендую периодически заглядывать на один из этих сайтов.&lt;/p&gt;&#xA;&lt;p&gt;Ruby:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.ruby-lang.org/en/downloads/branches/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://www.ruby-lang.org/en/downloads/branches/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://rubies.io/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://rubies.io/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://versionlog.com/ruby/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://versionlog.com/ruby/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://endoflife.date/ruby&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://endoflife.date/ruby&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Rails:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://rubyonrails.org/maintenance&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://rubyonrails.org/maintenance&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://endoflife.date/rails&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://endoflife.date/rails&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.fastruby.io/blog/ruby/rails/versions/compatibility-table.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://www.fastruby.io/blog/ruby/rails/versions/compatibility-table.html&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Не забывайте регулярно отслеживать и вовремя обновлять версии своих инструментов. Держите их в актуальном состоянии, это сохранить вас от головных болей в будущем.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

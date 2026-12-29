@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>If on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/if/</link>
+    <description>Recent content in If on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 12:08:55 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/if/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Область видимости переменных в Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/ruby-variable-scope/</link>
+      <pubDate>Thu, 23 Apr 2026 07:25:09 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/ruby-variable-scope/</guid>
+      <description>&lt;p&gt;В Ruby есть одна особенность: когда в условном выражении (&lt;code&gt;if&lt;/code&gt; / &lt;code&gt;unless&lt;/code&gt; / &lt;code&gt;case&lt;/code&gt; / &lt;code&gt;:?&lt;/code&gt; (ternary if)) вы определяете переменную, то она становится видимой и дальше.&#xA;Это выглядит так как будто до условного выражения ей присваивается nil и вы можете его явно не писать:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-ruby&#34; data-lang=&#34;ruby&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;a&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;kp&#34;&gt;nil&lt;/span&gt; &lt;span class=&#34;c1&#34;&gt;# in this case it is unnecessary&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;kp&#34;&gt;true&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;n&#34;&gt;a&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;42&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;end&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;puts&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;a&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;inspect&lt;/span&gt; &lt;span class=&#34;c1&#34;&gt;# 42&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Но если вы определяете переменную в блоке, то она определяется в локальной области видимости и за блоком она больше не видна, например:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

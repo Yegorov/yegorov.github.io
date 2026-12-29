@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>RV on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/rv/</link>
+    <description>Recent content in RV on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 12:08:55 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/rv/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Попробуйте начать использовать RV</title>
+      <link>https://yegorov.github.io/ru/notes/try-to-use-rv/</link>
+      <pubDate>Mon, 02 Mar 2026 13:07:27 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/try-to-use-rv/</guid>
+      <description>&lt;p&gt;Когда я начал изучать 2013 и работать на руби 2018 я использовал &lt;a href=&#34;https://rvm.io/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;RVM&lt;/code&gt;&lt;/a&gt; на своей рабочей станции.&#xA;На коммерческих проектах при настройке деплоя (с помощью Capistrano) большая популярность была у &lt;a href=&#34;https://rbenv.org/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;rbenv&lt;/code&gt;&lt;/a&gt;, в какой-то мере это являлось негласным стандартом на сервере.&#xA;RVM мне нравится тем что после его установки, он просто работает (одна из популярных ошибок была при установке старых версий руби и &lt;a href=&#34;https://github.com/rbenv/ruby-build/issues/1353&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;несовместимость с OpenSSL&lt;/a&gt;). Сейчас установка (и работа, запуск) старых версий в основном решается с помощью докера (бонусом вы получаете изолированную среду).&#xA;Меня полностью устраивает RVM но хочется иметь более современный инструмент работы с версиями руби. Я думаю что в ближайшее время это будет &lt;a href=&#34;https://github.com/spinel-coop/rv&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;RV&lt;/code&gt;&lt;/a&gt;. Я очень рекомендую вам его как минимум установить и попробовать.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

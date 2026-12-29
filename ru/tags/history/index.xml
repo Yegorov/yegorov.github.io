@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>History on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/history/</link>
+    <description>Recent content in History on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 12:08:55 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/history/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Эволюция Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/ruby-evolution/</link>
+      <pubDate>Fri, 27 Mar 2026 07:39:28 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/ruby-evolution/</guid>
+      <description>&lt;p&gt;Для того чтобы лучше разбираться в какой-либо технологии, недостаточно изучать документацию, читать книги и статьи для текущей версии.&#xA;Начинать рассматривать технологию нужно с истоков ее создания и в хронологическом порядке следовать до последней версии.&#xA;Важно понимать когда, что и начиная с какой версии была добавлена или убрана та или иная (какая-либо) особенность.&#xA;Исходя из этого принципа, для лучшего понимания языка Ruby я посоветовал бы обратиться к документации, книгам и сатьям для старых версий.&#xA;Отправной точкой и лучшим помошником в этом вам может стать веб ресурс &lt;a href=&#34;https://rubyreferences.github.io/rubychanges/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;rubyreferences&lt;/a&gt;, в котором собраны все значимые изменения языка Ruby начиная с версии 2.4.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

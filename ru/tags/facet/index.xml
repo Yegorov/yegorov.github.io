@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Facet on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/facet/</link>
+    <description>Recent content in Facet on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 11:08:55 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/facet/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Однострочный Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/ruby-one-liners/</link>
+      <pubDate>Wed, 13 May 2026 07:58:47 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/ruby-one-liners/</guid>
+      <description>&lt;p&gt;Одной из самых крутых особенностей в Ruby является, то что вы можете писать понятный и в тоже время короткий код.&#xA;Это особенно полезно, когда вы автоматизируете какие-либо повторяющиеся действия с помощью скриптов.&#xA;Чтобы понять как использовать Ruby в своих скриптах, в большинстве случаев вам будет достаточно заглянуть в стандартную помощь команды &lt;code&gt;ruby&lt;/code&gt;, а именно &lt;code&gt;ruby -h&lt;/code&gt; или &lt;code&gt;man ruby&lt;/code&gt;. И передать произвольный код с помощью параметра &lt;code&gt;-e&lt;/code&gt;, например так:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;ruby -e &lt;span class=&#34;s1&#34;&gt;&amp;#39;puts &amp;#34;Ruby One-Liners&amp;#34;&amp;#39;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Если хотите изучить эту тему более подробно, то я советую начать со следующих веб-ресурсов:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

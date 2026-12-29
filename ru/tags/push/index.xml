@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Push on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/push/</link>
+    <description>Recent content in Push on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 13:17:46 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/push/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Запуск CI-процесса</title>
+      <link>https://yegorov.github.io/ru/notes/start-ci-process/</link>
+      <pubDate>Wed, 21 Jan 2026 14:04:24 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/start-ci-process/</guid>
+      <description>&lt;p&gt;И снова о CI.&#xA;Представьте себе, что вам нужно запустить какой-нибудь CI процесс, но вы ничего не вносили в код и ручного запуска процесса в этом CI нету.&#xA;У вас есть два варианта:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Переписать хеш последнего коммита и сделать форс пуш&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;git commit --amend --no-edit --allow-empty&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;git push -f&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol start=&#34;2&#34;&gt;&#xA;&lt;li&gt;Добавить новый пустой коммит и сделать обычный пуш&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;git commit --allow-empty -m &lt;span class=&#34;s1&#34;&gt;&amp;#39;Run CI&amp;#39;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;git push&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Какой вариант для вас более приемлемый?&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>JavaScript on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/javascript/</link>
+    <description>Recent content in JavaScript on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 12:08:55 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/javascript/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Сравнение с другими языками</title>
+      <link>https://yegorov.github.io/ru/notes/comparison-with-different-languages/</link>
+      <pubDate>Fri, 20 Mar 2026 06:50:15 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/comparison-with-different-languages/</guid>
+      <description>&lt;p&gt;Хотите быстро изучить новый язык программирования, зная при этом на достаточно хорошем уровне другой, например Ruby?&#xA;После прочтения оффициальной документации и рекомендуемой сообществом книги, я посоветовал бы вам ознакомиться со сравнительными списками того как что-то можно сделать на языке, который вы знаете и то как это делается на другом языке, который вы пробуете изучать.&#xA;Эти два ресурса являются отличным фундаментом:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://hyperpolyglot.org/scripting&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://hyperpolyglot.org/scripting&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.lurklurk.org/rosetta.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://www.lurklurk.org/rosetta.html&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Даже если нового языка нет на этих сайтах, то вы можете следовать их плану. Это даже будеть эффективней, чем вы просто просмотрите.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

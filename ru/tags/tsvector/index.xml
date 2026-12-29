@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tsvector on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/tsvector/</link>
+    <description>Recent content in Tsvector on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 12:08:55 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/tsvector/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Векторный поиск в Elasticsearch</title>
+      <link>https://yegorov.github.io/ru/notes/vector-search-in-elasticsearch/</link>
+      <pubDate>Tue, 10 Mar 2026 06:27:19 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/vector-search-in-elasticsearch/</guid>
+      <description>&lt;p&gt;Если вы создаете приложение в котором нужен будет поиск, то я рекомендую на ранних этапах для этого начать использовать Elasticsearch.&#xA;Помимо обычного &lt;a href=&#34;https://www.elastic.co/docs/solutions/search/full-text&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;полнотестового поиска&lt;/a&gt;, Elasticsearch позволяет выполнить гибридный поиск: скомбинировать результаты текстового и &lt;a href=&#34;https://www.elastic.co/docs/solutions/search/vector/knn&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;векторного поиска&lt;/a&gt;.&#xA;Конечно при небольших объемах данных можно использовать PostgreSQL &lt;a href=&#34;https://www.postgresql.org/docs/current/datatype-textsearch.html&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;tsvector&lt;/a&gt; с расширением &lt;a href=&#34;https://github.com/pgvector/pgvector&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;pgvector&lt;/a&gt;, но в долгосрочной перспективе хорошую производительность обеспечит именно Elasticsearch.&#xA;Также хочу напомнить, что векторные представления можно извлекать не только из текста, но и из изображений или аудиофайлов (например, с помощью моделей &lt;a href=&#34;https://huggingface.co/sentence-transformers/models&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sentence Transformers&lt;/a&gt;). Это позволит пользователям комбинировать различные типы входных данных для поиска, достигая при этом максимальной точности результатов.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

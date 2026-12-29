@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PostgreSQL on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/postgresql/</link>
+    <description>Recent content in PostgreSQL on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 12:08:55 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/postgresql/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Получить размер базы данных</title>
+      <link>https://yegorov.github.io/ru/notes/get-database-size/</link>
+      <pubDate>Mon, 16 Feb 2026 14:19:59 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/get-database-size/</guid>
+      <description>&lt;p&gt;Когда вы работаете над быстрорастущим проектом, то вам рано или поздно придется наблюдать над тем как увеличивается размер вашей основной БД.&#xA;Эта информация вам будет особенно полезна, когда вы будете восстанавливать бекап на свой промежуточный сервер.&#xA;Также периодическое получение размера может помочь определить на ранних стадиях аномалию в БД. Согласитесь, но странно будет выглядеть если несколько часов размер был 2,5 ГБ, а сейчас - 1 ГБ и при этом вы не делали никаких манипуляций в этой БД.&#xA;Чтобы узнать размер БД вам достаточно выполнить один SQL-запрос:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Запуск Docker командой docker run</title>
+      <link>https://yegorov.github.io/ru/notes/docker-run-1/</link>
+      <pubDate>Wed, 11 Feb 2026 13:56:05 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/docker-run-1/</guid>
+      <description>&lt;p&gt;За последние несколько лет одной из самой популярной командой в терминале у меня остается &lt;a href=&#34;https://docs.docker.com/reference/cli/docker/container/run/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;docker run&lt;/code&gt;&lt;/a&gt;.&#xA;С помощью этой команды вы можете в считанные секунды получить почти любой готовый к работе сервис у себя локально.&#xA;Например последнюю версию Postgresql, вы можете запустить всего одной командой:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;docker run -d --rm &lt;span class=&#34;se&#34;&gt;\&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;se&#34;&gt;&lt;/span&gt;  --name postgres18 &lt;span class=&#34;se&#34;&gt;\&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;se&#34;&gt;&lt;/span&gt;  -v postgres:/var/lib/postgresql/18/docker &lt;span class=&#34;se&#34;&gt;\&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;se&#34;&gt;&lt;/span&gt;  -p 5432:5432 &lt;span class=&#34;se&#34;&gt;\&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;se&#34;&gt;&lt;/span&gt;  -e &lt;span class=&#34;nv&#34;&gt;POSTGRES_PASSWORD&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;postgres &lt;span class=&#34;se&#34;&gt;\&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;se&#34;&gt;&lt;/span&gt;  postgres:18.1&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;А попробовать новые фичи языка Ruby, запустив его интерактивную консоль, можно так:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

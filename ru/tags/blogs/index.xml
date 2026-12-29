@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blogs on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/blogs/</link>
+    <description>Recent content in Blogs on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 13:17:46 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/blogs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Информационная рассылка Ruby</title>
+      <link>https://yegorov.github.io/ru/notes/ruby-newsletter/</link>
+      <pubDate>Wed, 14 Jan 2026 12:03:08 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/ruby-newsletter/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://ghinda.com/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Lucian Ghinda&lt;/a&gt;, хочу поблагодарить вас за поиск новостей и статей, а также за подбор информации о Ruby. Это огромный объем работы.&lt;/p&gt;&#xA;&lt;p&gt;Из всех новостных рассылок по Ruby я читаю только три:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://newsletter.shortruby.com/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Short Ruby Newsletter&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://rubyweekly.com/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Ruby Weekly&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://ruby.libhunt.com/newsletter&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Awesome Ruby Newsletter&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Очень рекомендую на них подписаться!&#xA;Если вам нужно узнавать больше новостей о Ruby или Rails, то вы можете взглянуть на этот &lt;a href=&#34;https://github.com/Yegorov/awesome-ruby-blogs&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;замечательный список Ruby-блогов&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

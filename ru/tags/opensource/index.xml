@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>OpenSource on Артем Егоров</title>
+    <link>https://yegorov.github.io/ru/tags/opensource/</link>
+    <description>Recent content in OpenSource on Артем Егоров</description>
+    <generator>Hugo</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 29 Dec 2026 11:08:55 +0000</lastBuildDate>
+    <atom:link href="https://yegorov.github.io/ru/tags/opensource/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Вклад в Rake</title>
+      <link>https://yegorov.github.io/ru/notes/contribution-to-rake/</link>
+      <pubDate>Fri, 08 May 2026 07:14:38 +0000</pubDate>
+      <guid>https://yegorov.github.io/ru/notes/contribution-to-rake/</guid>
+      <description>&lt;p&gt;Около месяца назад я отправил свой первый пул-реквест (PR) в экосистему языка программирования Ruby - а именно в проект &lt;a href=&#34;https://ruby.github.io/rake/&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;code&gt;Rake&lt;/code&gt;&lt;/a&gt;.&#xA;Несколько недель назад &lt;a href=&#34;https://github.com/ruby/rake/pull/712&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;мой PR&lt;/a&gt; был принят в основную ветку, и разработчики даже выпустили &lt;a href=&#34;https://github.com/ruby/rake/releases/tag/v13.4.0&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;новую версию&lt;/a&gt;, включающую это исправление. Теперь в переменной окружения &lt;code&gt;TEST&lt;/code&gt; можно указывать сразу несколько файлов с тестами, которые будут запущены при выполнении команды &lt;code&gt;bundle exec rake test&lt;/code&gt;. Например:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;# Specific files&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nv&#34;&gt;TEST&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;test/unit/test_some.rb,test/integration/test_other.rb bundle &lt;span class=&#34;nb&#34;&gt;exec&lt;/span&gt; rake &lt;span class=&#34;nb&#34;&gt;test&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;c1&#34;&gt;# All files in specified folders and subfolders&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nv&#34;&gt;TEST&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;test/unit/**/*.rb,test/integration/**/*.rb bundle &lt;span class=&#34;nb&#34;&gt;exec&lt;/span&gt; rake &lt;span class=&#34;nb&#34;&gt;test&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Чтобы воспользоваться этой возможностью, убедитесь, что вы используете Rake версии 13.4.0 или более поздней, а тесты настроены для запуска через &lt;code&gt;Rake::TestTask&lt;/code&gt;:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
